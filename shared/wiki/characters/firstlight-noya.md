@@ -2,36 +2,40 @@
 name: Firstlight Noya
 aliases:
   - Alina
+  - Alina Colossi
   - Captain Alina
   - Slave No. 18
 summary: Captain of the Night Watch in Filanis and former Emor Grand Arena gladiator, a dutiful knight kept completely separate from New Star Guild's Noya.
 in:
   the_night_watch: close
-home: filanis_city
+home: alinas_insula
 known:
   the_night_watch: close
+  filanis_court: knows
 ---
 
 # Firstlight Noya
 
-Known in [[filanis_city|Filanis]] as **Alina**, Captain of
+Known in [[filanis_city|Filanis]] as **Alina Colossi**, Captain of
 [[the_night_watch|The Night Watch]], Firstlight Noya is a separate character
 from the [[new_star_guild|New Star Guild]]'s [[noya|Noya]]. Originally
-**Slave No. 18** in [[emor_city|Emor]]'s Grand Arena, she won her freedom and
-now carries a sword bought for her by her fellow gladiators. After dismissing
-corrupt islanders from the watch, she stands as Filanis's sole legitimate
-Night Watcher.
+**Slave No. 18** in [[emor_city|Emor]]'s Grand Arena, she spared foes with
+non-lethal cuts and fought [[olympia|Olympia]]'s mimicry puppets from midnight
+to dawn before Olympia bought, freed, and named her Alina Colossi ("light and
+hope"). She lives modestly in [[alinas_insula|Alina's Insula]] and stands as
+Filanis's honest Night Watch captain alongside [[lulu|Lulu]] and [[elis|Elis]].
 
 ## Profile
 
 - **Element / Rarity:** Lux, 5-star
 - **Role / Range:** Vanguard, Melee (Style: Inquisitive)
-- **Weapon:** Dual-wields a greatsword and longsword (the sword was pooled together by her arena comrades in Emor)
+- **Weapon:** Dual-wields the greatsword *Daybreak* and longsword *Dawn* (bought for her by her fellow gladiators in Emor)
+- **Magic:** Only flash magic (*Radiant Flame*, *Lightshaper*); struggles with other spells
 - **Affiliation:** [[the_night_watch|The Night Watch]] (Captain)
 - **Hair:** Long blonde hair tinted peach-pink with cyan diamond hair accents and a gold wing-like ear ornament
 - **Eyes:** Bright cyan
 - **Outfit:** White fur-trimmed cape/coat over her Night Watch uniform (chosen by Olympia)
-- **Marks:** Battle scar on her back from her gladiator days
+- **Marks:** Does not scar easily, though she bears memories of her arena days and tends the graveyard for Morgan, Myra, and Yonon in [[filanis_forest|Filanis Woods]]
 - **Likes:** Hot baths early in the morning, horseback riding, expensive bread from the lake-island bakery, Love Candle, Blazing Wings, Fiery Honeypot, Star Eclipse, Moonlit Companion, Cosmic Form, Chill Crushed Ice, Fragrant Ice Delight, Sweet Ice Furry
 - **Dislikes:** Corrupt Night Watchers, overwork and overtime, losing at chess, magic training (struggles to learn magic)
 

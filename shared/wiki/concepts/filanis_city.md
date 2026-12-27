@@ -1,15 +1,28 @@
 ---
 place_id: filanis_city
 name: Filanis
-summary: A past-era city of Night Watchers, Insula lodgings, underground caverns, and a towering Monolith seen in Special Chapter 2.
-map: { x: 0.56, y: 0.20 }
-connections: []
+aliases:
+  - City of Perfection
+  - Filanis Outer District
+summary: An ancient island city-state on the site of modern Philae; its working-class outer shore is friendly to Night Watch Captain Alina.
 backdrop: filanis-street
+map:
+  x: 0.56
+  y: 0.20
+connections: []
 ---
 
 # Filanis
 
-A past-era city reached through the [[white_room|White Room]] during
-[[story_main_ch7_ch9|Special Chapter 2]]. It features the Insula lodging
-district, a Bathhouse Test, water-carved underground caverns beneath the city,
-and a tower whose wishing altar once powered Coppelius's magic circle.
+Known as the "City of Perfection," Filanis is an island city-state in the
+distant past (Year 704 since Emor's founding), occupying the very site that
+will centuries later become [[philae_city|Philae]]. Surrounded by a broad lake
+and interlaced waterways, Filanis is sharply divided between the prosperous
+inner core of [[filanis_island|Filanis Island]] and this working-class outer
+shore.
+
+Outer-district residents toil daily for bread and rely on lakefront docks where
+puppets haul crates from the water. Unlike the islanders, people here welcome
+Captain Alina ([[firstlight-noya|Firstlight Noya]]) of
+[[the_night_watch|The Night Watch]] because she keeps the outer streets free of
+thieves and arson.

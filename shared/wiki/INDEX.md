@@ -29,7 +29,7 @@ their way around. Characters never read it, and the memory index skips it.
 `ashwind_clan`, `petal_bloom_guild`, `white_cat_troupe`, `desert_scorpions`,
 `goodwind_homecare`, `post_haste`, `trekker_association`, `imperial_guard`,
 `nocturn_eterna`, `neo_grace`, `scarlet_sights_media`, `creta_trading`,
-`the_night_watch`.
+`the_night_watch`, `filanis_court`.
 
 ## The Map
 
@@ -40,14 +40,18 @@ their way around. Characters never read it, and the memory index skips it.
   Silver, and Greenhouse Districts, Eastern Forest, Philaen Academy, Philae
   Monolith), `cangwu_city` (Yunji Retreat, Yanquan Academy), `mirage_town`
   (Eureka Bar, Mirage Monolith), and `sweetbrew_village` -> `eaze_village`.
-- **Secret / past-era dead-end branch:** `mirage_monolith` -> `white_room` ->
-  `filanis_city` (both have no `known` field so they stay hidden from the
-  public cast).
+- **Secret / past-era Filanis branch:** `mirage_monolith` -> `white_room` ->
+  `filanis_city` (with `filanis_island`, `alinas_insula`, `olympia_bathhouse`,
+  `filanis_forest`, `beneath_filanis`, `filanis_tower_gate`, and
+  `filanis_tower_throne`; no `known` field so it stays hidden from present-day
+  Nova characters).
 
 ## The Cast
 
-- `characters/`: 6 pages (`tyrant-male`, `tyrant-female`, `amber`, `iris`,
-  `noya`, and `firstlight-noya` as an entirely separate character).
+- `characters/`: 11 pages:
+  - **Simulated (10):** `tyrant-male`, `tyrant-female`, `amber`, `iris`,
+    `noya`, `firstlight-noya`, `elis`, `leita`, `lulu`, `coppelius`.
+  - **Background NPC (1):** `olympia` (Archon Olympia).
 - `systemAgent`: `iris`; `defaultUserCharacter`: `tyrant-male`.
 
 ## Art & Sprite Sources

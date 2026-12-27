@@ -1,0 +1,43 @@
+{
+  "outfits": {
+    "bath": "a white bath towel with her lavender hair tied up in a side bun"
+  },
+  "stickers": {
+    "neutral": {
+      "look": "neutral, composed crimson eyes, hand clutching her white scarf"
+    },
+    "happy": {
+      "look": "happy, warm clever closed-mouth smile"
+    },
+    "shy": {
+      "look": "shy, blushing cheeks, soft quiet gaze"
+    },
+    "angry": {
+      "look": "angry, furrowed brows, sharp shout"
+    },
+    "flustered": {
+      "look": "flustered, blushing lightly with a tiny sweat drop, mouth barely open"
+    },
+    "smug": {
+      "look": "smug, half-lidded teasing grin"
+    },
+    "playful": {
+      "look": "playful, eyes shut with a cheeky cat grin"
+    },
+    "sighing": {
+      "look": "sighing, eyes closed, mouth open in an exhale"
+    },
+    "worried": {
+      "look": "worried, drooping brows, sweat drop, uneasy expression"
+    },
+    "bath-neutral": {
+      "look": "neutral, calm crimson gaze in a white bath towel"
+    },
+    "bath-angry": {
+      "look": "angry, furrowed brows shouting indignantly in a bath towel"
+    },
+    "bath-pouting": {
+      "look": "pouting, blushing cheeks puffed in annoyance"
+    }
+  }
+}

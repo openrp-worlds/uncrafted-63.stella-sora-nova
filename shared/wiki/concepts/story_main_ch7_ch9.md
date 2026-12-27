@@ -5,7 +5,7 @@ aliases:
   - Lingering Warmth
   - A Monolith Too Far
   - Wholeness at Reunion's Dawn
-summary: The Philae Monolith auction and Floor 51 trial, the journey to Mirage and Aunt Allie's return, and the Salvation Committee clash.
+summary: The Philae Monolith auction and Floor 51 trial, Mirage and Aunt Allie's return, the Narrow Door convergence, and the past-era Filanis arc.
 known:
   new_star_guild: close
 ---
@@ -71,39 +71,44 @@ mining-franchise chess piece to Hazana's Desert Scorpions for backup.
   above, and even inside the Boss's Domain, Amber and the Tyrant are wiped out
   when a sky Monolith crashes down onto Mirage. Back in the White Room,
   Bernina and Virigia show footage of the destruction and reveal Monoliths also
-  exist in the sky and ocean, while Vita formats herself to reveal the full
-  truth so the Tyrant can reach fate's endgame.
+  exist in the sky and ocean, while Vita formats her Text Processing and Visual
+  Perception modules to reveal the truth.
 - **The True End - Narrow Door:** The Tyrant secures a cease-fire protecting
   Mirage by offering to meet Angie alone on the top floor of the Desert
   Monolith. Secretly, the Tyrant stations the New Star Guild, Nazuka, Chitose,
   Minova, Nazuna, and Otoha (dropping her "Itoha" disguise) inside the Boss's
   Domain to ambush Angie as she exits the elevator, leading to the final
-  convergence at the "narrow door."
+  convergence at the "narrow door." Angie reveals she watched Nova end 4 years
+  in the future and traveled 10 years back, warning that the Salvation
+  Committee must sail to stop a collapsing **ocean Monolith** ("the foundation
+  of Nova") before a third of the continent is lost.
 
 ## Special Chapter 2: Wholeness at Reunion's Dawn
 
-- **Yesterday Once More:** Trapped in the White Room after Chapter 9, the
-  Tyrant awakens from a Wishing Box in an unfamiliar past near
-  [[filanis_city|Filanis]] alongside Elis (who claims to be Iris's older sister
-  and the Tyrant's slave) and a Night Watcher named Alina, taking the guise of
-  an Acolyte.
-- **Insula:** After passing Filanis's Bathhouse Test, the Tyrant wakes in
-  Alina's Insula (an apartment/lodging district in Filanis). Elis convinces
-  Alina to cover food and lodging (privately noting the Tyrant is actually the
-  "Fallen Saintess"). Meanwhile, Olympia invites Saintess Leita to pursue
-  "perfection."
+- **Yesterday Once More:** Trapped in the [[white_room|White Room]] (revealed
+  to be the inside of the Tyrant's Wishing Box spun by the White King piece),
+  the Tyrant pushes open the lid-shaped "narrow door" and awakens in Year 704
+  near ancient [[filanis_city|Filanis]] alongside [[elis|Elis]] (claiming to be
+  Iris's older sister and the Tyrant's slave) and Night Watch Captain Alina
+  ([[firstlight-noya|Firstlight Noya]]).
+- **Insula & Bathhouse:** After passing the **Bathhouse Test** (enduring 3.5
+  hours via magic immunity at [[olympia_bathhouse|Olympia Bathhouse]], staffed
+  by [[lulu|Lulu]]), the Tyrant stays at [[alinas_insula|Alina's Insula]].
+  Meanwhile, [[olympia|Archon Olympia]] invites Saintess
+  [[leita|Claudia Leita]] to pursue "perfection" while concealing her
+  100,000-soul vessel and worldwide *Namebind* plot (see [[filanis_lore]]).
 - **The Truth Underground:** Following clues from an abandoned fireplace, the
-  Tyrant, Elis, Alina, and Lulu descend into water-carved caverns beneath
-  Filanis. Using Ventus magic, Elis tracks Filanian slavers holding citizens
-  and children under a magic circle; solving the case earns Alina the right to
-  enter Filanis's Monolith/Tower and make a wish.
-- **The Wish of a Single Grain:** Inside the tower's throne room, the Tyrant
-  makes a wish that cuts off Coppelius's mana supply from the tower, freeing
-  their companions' souls as [[noya|Noya]] calls out her true name ("Born of
-  the arena") to strike him down.
-- **Epilogue - As the Past Becomes the Future:** Having wished for Noya's arena
-  dream ("no more slaves in the tower"), Elis smashes the magic circle's core
-  and Noya defeats Coppelius as Olympia shatters without mana, freeing the
-  citizens in the coffins. The Tyrant begins fading into ash to pay the
-  tower's price before waking in the present to Iris, Amber, and Noya
-  welcoming them back.
+  Tyrant, Elis, Alina, and Lulu descend into
+  [[beneath_filanis|Caverns Beneath Filanis]], exposing the magic circle
+  draining entranced captives as puppet fuel and earning entry to
+  [[filanis_tower_gate|Filanis Tower]].
+- **The Wish of a Single Grain & Epilogue:** At
+  [[filanis_tower_throne|Chamber of the Altar]], the Tyrant's wish cuts off
+  [[coppelius|Coppelius]]'s mana supply and transforms future towers into
+  modern [[monoliths|Monoliths]] that cannot compel human sacrifice. Breaking
+  *Namebind*, Alina chooses the name **Noya** ("grain of sand") and strikes
+  Coppelius down as Elis shatters the bathhouse circle with the Tyrant's
+  magic-immune hair and Olympia collapses. Paid with their body turning to ash,
+  the Tyrant returns to the White Room where caregiver Beatrixa blocks Bernina
+  and Virigia's contract trap, and friends' prayers transmit fresh "destiny
+  coordinates" bringing the Tyrant back to the present.

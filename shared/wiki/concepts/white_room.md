@@ -19,6 +19,10 @@ backdrop: white-room
 
 # White Room
 
-An extradimensional convergence of time and space concealed inside the
-[[monoliths|Monoliths]]. It has no ordinary entrance and is known only to the
-Tyrant, Vita, Virigia, and Bernina.
+An extradimensional convergence of time and space spun by the **White King**
+chess piece, concealed inside the [[monoliths|Monoliths]]. It is literally the
+interior of the Tyrant's Wishing Box, where the Tyrant's body is forged and
+their indestructible soul rests (explaining their magic immunity). Known only
+to the Tyrant, Vita, Virigia, Bernina, and caregiver Beatrixa; opening its
+lid-shaped "narrow door" sent the Tyrant's soul into ancient
+[[filanis_city|Filanis]].

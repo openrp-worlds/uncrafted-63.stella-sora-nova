@@ -1,0 +1,17 @@
+{
+  "eyeline": 0.14,
+  "placement": {
+    "": {
+      "centre": 0.53,
+      "floor": 1,
+      "eyes": 0.14,
+      "scale": 0.93
+    },
+    "witch": {
+      "centre": 0.519,
+      "floor": 0.997,
+      "eyes": 0.14,
+      "scale": 0.82
+    }
+  }
+}

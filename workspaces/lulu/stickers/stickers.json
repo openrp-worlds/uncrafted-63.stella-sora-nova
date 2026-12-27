@@ -1,0 +1,40 @@
+{
+  "outfits": {
+    "witch": "a wide-brimmed black and violet witch hat with a crescent moon, dark cloak, and trailing rune straps"
+  },
+  "stickers": {
+    "neutral": {
+      "look": "neutral, bright pink eyes, cheerful open smile, adjusting her capelet"
+    },
+    "happy": {
+      "look": "happy, soft blushing warm closed-mouth smile"
+    },
+    "worried": {
+      "look": "worried, drooping brows, nervous wincing mouth"
+    },
+    "shy": {
+      "look": "shy, blushing cheeks, uneasy upturned brows"
+    },
+    "excited": {
+      "look": "excited, wide dot eyes, ecstatic open grin"
+    },
+    "witch-neutral": {
+      "look": "neutral, steady magenta eyes peeking under a wide black witch hat"
+    },
+    "witch-calm": {
+      "look": "calm, eyes closed peacefully beneath her witch hat"
+    },
+    "witch-happy": {
+      "look": "happy, bright magenta eyes, confident smile"
+    },
+    "witch-smug": {
+      "look": "smug, eyes closed with a sly grin"
+    },
+    "witch-shocked": {
+      "look": "shocked, wide eyes with a sweat drop, startled grimace"
+    },
+    "witch-menacing": {
+      "look": "menacing, upper face shadowed, glowing magenta glare"
+    }
+  }
+}

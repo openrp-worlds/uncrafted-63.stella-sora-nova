@@ -1,0 +1,22 @@
+{
+  "stickers": {
+    "neutral": {
+      "look": "neutral, serene golden eyes, gentle closed-mouth smile, hand near her collar"
+    },
+    "happy": {
+      "look": "happy, warm eyes, soft affectionate smile"
+    },
+    "surprised": {
+      "look": "surprised, tiny sweat drop, mouth open in a small o"
+    },
+    "sighing": {
+      "look": "sighing, eyes closed, sweat drop, soft breath"
+    },
+    "winking": {
+      "look": "winking, one eye closed with a gentle playful smile"
+    },
+    "namebound": {
+      "look": "menacing, glowing emerald-green eyes under Namebind control, mouth open"
+    }
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "eyeline": 0.12,
+  "placement": {
+    "": {
+      "centre": 0.485,
+      "floor": 0.998,
+      "eyes": 0.12,
+      "scale": 0.81
+    },
+    "bath": {
+      "centre": 0.632,
+      "floor": 0.998,
+      "eyes": 0.12,
+      "scale": 0.81
+    }
+  }
+}

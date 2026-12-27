@@ -1,0 +1,22 @@
+{
+  "outfits": {
+    "puppet": "a ball-jointed clockwork puppet body in blue and gold jester regalia with a plumed hat and harp staff"
+  },
+  "stickers": {
+    "neutral": {
+      "look": "neutral, smooth masked face with a pale glowing diamond eye-slit under an indigo hood"
+    },
+    "angry": {
+      "look": "angry, crimson glowing diamond eye-slit flashing under his hood"
+    },
+    "calm": {
+      "look": "calm, cool blue diamond eye-slit glowing steadily"
+    },
+    "flustered": {
+      "look": "flustered, pink diamond eye-slit with a sweat drop on his mask"
+    },
+    "puppet-neutral": {
+      "look": "neutral, true ball-jointed puppet form in blue and gold regalia holding a harp staff"
+    }
+  }
+}
