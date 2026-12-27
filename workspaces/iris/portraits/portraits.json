@@ -1,0 +1,41 @@
+{
+  "eyeline": 0.115,
+  "placement": {
+    "": {
+      "centre": 0.494,
+      "floor": 0.998,
+      "eyes": 0.115,
+      "scale": 0.78
+    },
+    "happy": {
+      "centre": 0.51,
+      "floor": 0.995,
+      "eyes": 0.13,
+      "scale": 1.4
+    },
+    "tech": {
+      "centre": 0.43,
+      "floor": 0.999,
+      "eyes": 0.115,
+      "scale": 0.77
+    },
+    "pajamas": {
+      "centre": 0.511,
+      "floor": 0.998,
+      "eyes": 0.115,
+      "scale": 0.79
+    },
+    "swimsuit": {
+      "centre": 0.522,
+      "floor": 0.999,
+      "eyes": 0.115,
+      "scale": 0.83
+    },
+    "cafe": {
+      "centre": 0.404,
+      "floor": 0.999,
+      "eyes": 0.115,
+      "scale": 0.8
+    }
+  }
+}

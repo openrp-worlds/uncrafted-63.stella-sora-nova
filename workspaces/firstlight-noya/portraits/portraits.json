@@ -1,0 +1,17 @@
+{
+  "eyeline": 0.125,
+  "placement": {
+    "": {
+      "centre": 0.515,
+      "floor": 0.998,
+      "eyes": 0.125,
+      "scale": 0.82
+    },
+    "armed": {
+      "centre": 0.564,
+      "floor": 0.999,
+      "eyes": 0.125,
+      "scale": 0.82
+    }
+  }
+}

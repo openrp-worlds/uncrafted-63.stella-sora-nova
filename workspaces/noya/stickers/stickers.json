@@ -1,0 +1,93 @@
+{
+  "outfits": {
+    "streetwear": "a white and lime-green jacket over a black crop top",
+    "swimsuit": "a striped bikini with pink heart sunglasses pushed up on her head",
+    "pajamas": "a yellow sleep top under an open white shirt with her pink bear plushie on her shoulder"
+  },
+  "stickers": {
+    "neutral": {
+      "look": "neutral, bright teal eyes, warm closed-mouth smile, hand on her hip"
+    },
+    "content": {
+      "look": "content, eyes shut in a gentle smile, hand on her hip"
+    },
+    "laughing": {
+      "look": "laughing, eyes squeezed shut, big open-mouthed grin"
+    },
+    "excited": {
+      "look": "excited, bright open eyes, wide cheerful grin"
+    },
+    "yay": {
+      "look": "excited, eyes squeezed shut cheering with fists up, text reads 'YAY'"
+    },
+    "thanks": {
+      "look": "happy, hugging a red gift box with a gold bow, text reads 'THANKS~'"
+    },
+    "cocoa": {
+      "look": "eager, wide sparkling eyes licking lips, holding a steaming red cocoa mug"
+    },
+    "beach-chill": {
+      "look": "happy, buried in sand wearing heart sunglasses, flashing double peace signs"
+    },
+    "chugging": {
+      "look": "excited, squinting happily while gulping down a peach soda can"
+    },
+    "watermelon-split": {
+      "look": "mischievous, blindfolded with heart sunglasses holding a wooden stick next to a watermelon"
+    },
+    "cool-shades": {
+      "look": "smug, adjusting pink heart sunglasses with a cheeky grin"
+    },
+    "headpats": {
+      "look": "elated, eyes squeezed shut cheering wildly while getting headpats"
+    },
+    "glug": {
+      "look": "calm, eyes shut calmly drinking a soda can, text reads 'GLUG GLUG'"
+    },
+    "sheepish": {
+      "look": "sheepish, nervous sweat drop, awkward closed-mouth grin"
+    },
+    "worried": {
+      "look": "worried, upturned brows, mouth open in concern"
+    },
+    "shocked": {
+      "look": "shocked, blank wide white eyes, wavy panicked mouth"
+    },
+    "confused": {
+      "look": "confused, dizzy spiral eyes, sweat drop, mouth open"
+    },
+    "happy": {
+      "look": "happy, soft blush, warm gentle smile"
+    },
+    "flustered": {
+      "look": "flustered, deep crimson blush across cheeks, troubled brows"
+    },
+    "streetwear-happy": {
+      "look": "happy, bright open smile, beaming with energy"
+    },
+    "streetwear-smug": {
+      "look": "smug, confident closed-mouth grin, head tilted"
+    },
+    "streetwear-neutral": {
+      "look": "neutral, calm steady gaze, closed mouth"
+    },
+    "swimsuit-happy": {
+      "look": "happy, big cheerful grin, holding her heart sunglasses"
+    },
+    "swimsuit-worried": {
+      "look": "worried, drooping brows, small uneasy frown"
+    },
+    "swimsuit-confused": {
+      "look": "confused, dizzy spiral eyes, mouth open"
+    },
+    "pajamas-happy": {
+      "look": "happy, bright eyes, relaxed warm smile"
+    },
+    "pajamas-annoyed": {
+      "look": "annoyed, sharp furrowed brows, firm frown"
+    },
+    "pajamas-neutral": {
+      "look": "neutral, calm gaze, lips slightly parted"
+    }
+  }
+}

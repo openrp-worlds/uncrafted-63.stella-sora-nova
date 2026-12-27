@@ -1,0 +1,119 @@
+{
+  "outfits": {
+    "penguin": "a bulky plush penguin costume",
+    "dress": "a dark green and black outfit holding a green book",
+    "swimsuit": "a white halter swimsuit with tropical flowers in her hair, holding her flip phone",
+    "pajamas": "light-blue pajamas and a fluffy white cat-ear headband",
+    "casual": "a white and navy sailor top with a white headband"
+  },
+  "stickers": {
+    "neutral": {
+      "look": "neutral, golden eyes steady, lips barely parted, holding dual pistols"
+    },
+    "calm": {
+      "look": "calm, eyes closed, relaxed closed mouth, holding dual pistols"
+    },
+    "deadpan": {
+      "look": "deadpan, flat stare, mouth closed in a straight line, holding dual pistols"
+    },
+    "surprised": {
+      "look": "surprised, eyes steady, mouth open in a small o, holding dual pistols"
+    },
+    "peeking": {
+      "look": "shy, blushing, peeking nervously from behind a wall"
+    },
+    "left-on-read": {
+      "look": "unimpressed, staring flatly at her flip phone, text reads 'LEFT ON READ?'"
+    },
+    "meow": {
+      "look": "excited, arms raised like paws, blushing, text reads 'MEOW!'"
+    },
+    "sparkling": {
+      "look": "amazed, wide sparkling golden eyes beside a black cat and gold ornament"
+    },
+    "wiggling": {
+      "look": "playful, turned away like a little cat doodle"
+    },
+    "headpats": {
+      "look": "content, blushing and squinting happily while getting headpats with floating hearts"
+    },
+    "staring": {
+      "look": "curious, standing still with wide golden eyes and a soft blush"
+    },
+    "typing": {
+      "look": "focused, blushing, holding her blue flip phone up near her face"
+    },
+    "waiting-reply": {
+      "look": "worried, glancing nervously at her blue flip phone"
+    },
+    "gloomy": {
+      "look": "gloomy, curled up hugging her knees in dark sketch lines with seaweed on her head"
+    },
+    "disappointed": {
+      "look": "disappointed, half-lidded stare holding her flip phone with a tiny sweat drop"
+    },
+    "shy": {
+      "look": "shy, blushing lightly, glancing downward with a quiet expression"
+    },
+    "annoyed": {
+      "look": "annoyed, eyes narrowed in a sharp glare, small frown"
+    },
+    "sleepy": {
+      "look": "sleepy, eyes closed, brows relaxed, quiet mouth"
+    },
+    "pouting": {
+      "look": "pouting, glancing aside with a small frown"
+    },
+    "menacing": {
+      "look": "menacing, face shadowed across the upper eyes, cold glare"
+    },
+    "worried": {
+      "look": "worried, brows upturned, eyes uneasy, small frown"
+    },
+    "winking": {
+      "look": "winking, one eye shut, gentle quiet look"
+    },
+    "sad": {
+      "look": "sad, eyes closed, brows drooping, lips slightly parted"
+    },
+    "penguin-neutral": {
+      "look": "neutral, steady golden eyes, peeking out of the penguin costume"
+    },
+    "penguin-happy": {
+      "look": "happy, eyes shut in a bright smile, blushing lightly"
+    },
+    "dress-neutral": {
+      "look": "neutral, steady golden eyes, holding a book against her chest"
+    },
+    "dress-confused": {
+      "look": "confused, dizzy spiral golden eyes, sweat drop, mouth open"
+    },
+    "swimsuit-neutral": {
+      "look": "neutral, steady golden eyes, holding her flip phone"
+    },
+    "swimsuit-annoyed": {
+      "look": "annoyed, narrowed glare, small frown, holding her flip phone"
+    },
+    "swimsuit-wincing": {
+      "look": "wincing, one eye shut tight, teeth gritted slightly"
+    },
+    "pajamas-neutral": {
+      "look": "neutral, relaxed half-lidded golden eyes"
+    },
+    "pajamas-deadpan": {
+      "look": "deadpan, flat half-lidded stare, closed mouth"
+    },
+    "pajamas-sleepy": {
+      "look": "sleepy, drowsy upturned brows, soft tired expression"
+    },
+    "casual-neutral": {
+      "look": "neutral, calm golden eyes, soft closed mouth"
+    },
+    "casual-determined": {
+      "look": "determined, confident gaze, faint smile"
+    },
+    "casual-angry": {
+      "look": "angry, face shadowed, fierce narrowed glare"
+    }
+  }
+}

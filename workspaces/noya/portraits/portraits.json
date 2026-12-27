@@ -1,0 +1,29 @@
+{
+  "eyeline": 0.12,
+  "placement": {
+    "": {
+      "centre": 0.502,
+      "floor": 0.998,
+      "eyes": 0.12,
+      "scale": 0.78
+    },
+    "streetwear": {
+      "centre": 0.409,
+      "floor": 0.999,
+      "eyes": 0.12,
+      "scale": 0.78
+    },
+    "swimsuit": {
+      "centre": 0.524,
+      "floor": 0.999,
+      "eyes": 0.12,
+      "scale": 0.79
+    },
+    "pajamas": {
+      "centre": 0.492,
+      "floor": 0.999,
+      "eyes": 0.12,
+      "scale": 0.77
+    }
+  }
+}

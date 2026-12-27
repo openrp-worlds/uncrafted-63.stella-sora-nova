@@ -1,0 +1,94 @@
+{
+  "outfits": {
+    "formal": "a dark blue and black formal suit with gold trim",
+    "cloak": "a thick white hooded cloak and blue scarf",
+    "bath": "a white bath towel with a folded towel and rubber duck perched on his head",
+    "scout": "a green and brown scout uniform with a lime-green tie",
+    "swimsuit": "a light-blue and white swimsuit hoodie, shorts, and sunglasses pushed up on his head",
+    "pajamas": "a white and blue sleep top, grey pants, and a blue sleep mask on his head",
+    "christmas": "his black and blue jacket topped with a red Santa hat"
+  },
+  "stickers": {
+    "neutral": {
+      "look": "neutral, calm blue eye, closed mouth, standing relaxed"
+    },
+    "texting": {
+      "look": "texting, relaxed gaze, holding a blue smartphone with a chess-piece keychain"
+    },
+    "thinking": {
+      "look": "thinking, calm gaze, one hand resting under his chin"
+    },
+    "sighing": {
+      "look": "sighing, eyes closed, mouth slightly open"
+    },
+    "deadpan": {
+      "look": "deadpan, half-lidded flat stare, closed mouth"
+    },
+    "calm": {
+      "look": "calm, eyes closed peacefully, lips barely parted"
+    },
+    "flustered": {
+      "look": "flustered, sweat drops, tense awkward grimace"
+    },
+    "annoyed": {
+      "look": "annoyed, furrowed brow, serious sharp gaze"
+    },
+    "happy": {
+      "look": "happy, bright blue eye, warm gentle smile"
+    },
+    "gloomy": {
+      "look": "gloomy, dark shadow covering his eyes, ominous expression"
+    },
+    "formal-neutral": {
+      "look": "neutral, composed blue eye, closed mouth"
+    },
+    "formal-calm": {
+      "look": "calm, eyes closed peacefully"
+    },
+    "cloak-worried": {
+      "look": "worried, uneasy brow, tiny sweat drop above the blue scarf"
+    },
+    "cloak-happy": {
+      "look": "happy, warm gentle smile above the blue scarf"
+    },
+    "bath-neutral": {
+      "look": "neutral, relaxed gaze, hand at his chin, duck on his head"
+    },
+    "bath-calm": {
+      "look": "calm, eyes closed peacefully, hand at his chin, duck on his head"
+    },
+    "scout-neutral": {
+      "look": "neutral, steady calm gaze"
+    },
+    "scout-calm": {
+      "look": "calm, eyes closed peacefully"
+    },
+    "swimsuit-neutral": {
+      "look": "neutral, calm blue eye, sunglasses resting on his hair"
+    },
+    "swimsuit-calm": {
+      "look": "calm, eyes closed peacefully"
+    },
+    "swimsuit-happy": {
+      "look": "happy, warm gentle smile"
+    },
+    "pajamas-neutral": {
+      "look": "neutral, relaxed gaze, sleep mask on his head"
+    },
+    "pajamas-calm": {
+      "look": "calm, eyes closed peacefully"
+    },
+    "pajamas-happy": {
+      "look": "happy, gentle warm smile"
+    },
+    "christmas-neutral": {
+      "look": "neutral, calm gaze, hand at his chin, wearing a Santa hat"
+    },
+    "christmas-calm": {
+      "look": "calm, eyes closed peacefully, wearing a Santa hat"
+    },
+    "christmas-happy": {
+      "look": "happy, warm gentle smile, wearing a Santa hat"
+    }
+  }
+}

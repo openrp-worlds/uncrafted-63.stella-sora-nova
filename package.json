@@ -1,0 +1,42 @@
+{
+  "name": "stella-sora-nova",
+  "displayName": "Stella Sora: Nova",
+  "version": "1.0.0",
+  "description": "Across the world of Nova stand enigmatic star-marked towers called Monoliths. Inside their shifting, law-defying floors, adventurers known as Trekkers battle Stellaroids to reach Wishing Boxes and trade memories for valuable Artifacts. You are the Tyrant ('Boss'), discovered inside a Wishing Box by the cash-strapped New Star Guild as they travel Nova in their homemade caravan, the Lucky Oasis ('Loxy').",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/openrp-worlds/uncrafted-63.stella-sora-nova.git"
+  },
+  "private": true,
+  "kazusa": {
+    "madeWith": "0.12.1",
+    "cover": "shared/cover.png",
+    "avatar": "shared/avatar.png",
+    "systemAgent": "iris",
+    "language": "en",
+    "defaultCharacters": [
+      "amber",
+      "iris",
+      "noya",
+      "tyrant-male",
+      "tyrant-female"
+    ],
+    "defaultUserCharacter": "tyrant-male",
+    "config": {
+      "welcome": [
+        "Welcome to Nova, Boss! I'm Iris, the New Star Guild's mage, logistician, and accountant, so I'll be keeping our ledger and this world in order.",
+        "You're set up to play as Male Tyrant alongside the rest of the New Star Guild aboard the Lucky Oasis (Amber, Noya, Female Tyrant, and me). Time is paused for now, so nobody is spending tokens until you press play by the clock.",
+        "To change who is active, open Characters and pick Who's active (or just ask me). You can also switch who you play as from your name at the bottom of the screen.",
+        "Whenever you want to add new Trekkers, guilds, Monoliths, or stops across Nova, just tell me. Where should we head first, Boss?"
+      ],
+      "user": {
+        "id": "user:tyrant",
+        "name": "Tyrant"
+      },
+      "world": {
+        "title": "Nova",
+        "summary": "Monoliths, Trekkers, and the New Star Guild on the road."
+      }
+    }
+  }
+}

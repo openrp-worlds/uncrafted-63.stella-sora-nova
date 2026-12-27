@@ -1,0 +1,46 @@
+{
+  "outfits": {
+    "armed": "her white fur-trimmed Night Watch cloak with her sword drawn"
+  },
+  "stickers": {
+    "neutral": {
+      "look": "neutral, composed cyan gaze, lips barely parted, hand resting on her sword hilt"
+    },
+    "calm": {
+      "look": "calm, eyes closed peacefully, hand resting on her sword hilt"
+    },
+    "surprised": {
+      "look": "surprised, eyes wide, mouth open in a small o, hand on her sword hilt"
+    },
+    "determined": {
+      "look": "determined, focused half-lidded cyan gaze"
+    },
+    "content": {
+      "look": "content, eyes closed peacefully, soft closed mouth"
+    },
+    "curious": {
+      "look": "curious, wide attentive cyan eyes, lips barely parted"
+    },
+    "shy": {
+      "look": "shy, eyes closed, faint blush, gentle closed-mouth smile"
+    },
+    "confused": {
+      "look": "confused, dizzy spiral eyes, flustered expression"
+    },
+    "worried": {
+      "look": "worried, drooping brows, uneasy gaze"
+    },
+    "angry": {
+      "look": "angry, face shadowed, one eye shut wincing fiercely, teeth gritted"
+    },
+    "armed-happy": {
+      "look": "happy, bright confident smile, sword drawn"
+    },
+    "armed-neutral": {
+      "look": "neutral, steady focused gaze, lips parted"
+    },
+    "armed-flustered": {
+      "look": "flustered, blushing cheeks, troubled brows, glancing aside"
+    }
+  }
+}

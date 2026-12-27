@@ -1,0 +1,59 @@
+{
+  "eyeline": 0.12,
+  "placement": {
+    "": {
+      "centre": 0.51,
+      "floor": 0.998,
+      "eyes": 0.12,
+      "scale": 0.83
+    },
+    "thinking": {
+      "centre": 0.53,
+      "floor": 0.998,
+      "eyes": 0.12,
+      "scale": 0.83
+    },
+    "formal": {
+      "centre": 0.543,
+      "floor": 0.999,
+      "eyes": 0.12,
+      "scale": 0.83
+    },
+    "cloak": {
+      "centre": 0.527,
+      "floor": 1,
+      "eyes": 0.12,
+      "scale": 0.84
+    },
+    "bath": {
+      "centre": 0.527,
+      "floor": 0.999,
+      "eyes": 0.12,
+      "scale": 0.84
+    },
+    "scout": {
+      "centre": 0.522,
+      "floor": 1,
+      "eyes": 0.12,
+      "scale": 0.83
+    },
+    "swimsuit": {
+      "centre": 0.565,
+      "floor": 0.998,
+      "eyes": 0.12,
+      "scale": 0.82
+    },
+    "pajamas": {
+      "centre": 0.56,
+      "floor": 0.998,
+      "eyes": 0.12,
+      "scale": 0.83
+    },
+    "christmas": {
+      "centre": 0.57,
+      "floor": 0.998,
+      "eyes": 0.12,
+      "scale": 0.84
+    }
+  }
+}

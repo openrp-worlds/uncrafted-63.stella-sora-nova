@@ -1,0 +1,106 @@
+{
+  "outfits": {
+    "tech": "a black outfit with a bright lime-green ribbon and headband, holding a red book",
+    "pajamas": "a navy ruffled nightdress",
+    "swimsuit": "a white and blue sailor swimsuit with a white beret",
+    "cafe": "a white blouse and black suspender pinafore"
+  },
+  "stickers": {
+    "neutral": {
+      "look": "neutral, composed gaze, one hand resting on her tie, holding her briefcase"
+    },
+    "annoyed": {
+      "look": "annoyed, eyes shut, brows knit slightly, lips pressed in a small pout"
+    },
+    "sighing": {
+      "look": "sighing, eyes closed, mouth open in a small round breath"
+    },
+    "worried": {
+      "look": "worried, brows upturned, eyes wide, mouth slightly open"
+    },
+    "flustered": {
+      "look": "flustered, sweat drop on cheek, eyes wide, mouth open"
+    },
+    "need-help": {
+      "look": "curious, holding her red book open with sparkles, text reads 'NEED HELP?'"
+    },
+    "munching": {
+      "look": "happy, eyes shut chewing happily with a crumb on her cheek holding a cookie"
+    },
+    "counting-money": {
+      "look": "elated, clutching stacks of bills in front of a pile of money"
+    },
+    "smug-doodle": {
+      "look": "smug, wide blank eyes with a cheeky cat smile"
+    },
+    "headpats": {
+      "look": "elated, eyes shut smiling brightly while getting headpats among pink flowers"
+    },
+    "rich": {
+      "look": "elated, wearing sunglasses in a shower of raining bills"
+    },
+    "drooling": {
+      "look": "drooling, blissful half-lidded blush, mouth open"
+    },
+    "panicked": {
+      "look": "panicked, spiral eyes, blushing hard, frantically tapping delete on her phone"
+    },
+    "shy": {
+      "look": "shy, blushing across her cheeks, nervous sweat drop, looking aside"
+    },
+    "content": {
+      "look": "content, bright crimson eyes, gentle closed-mouth smile"
+    },
+    "cheerful": {
+      "look": "cheerful, bright crimson eyes, open beaming smile"
+    },
+    "indignant": {
+      "look": "indignant, brows angled down, mouth open mid-protest"
+    },
+    "angry": {
+      "look": "angry, sharp furrowed brows, firm frown"
+    },
+    "sad": {
+      "look": "sad, drooping worried brows, sweat drop, lips parted"
+    },
+    "tech-neutral": {
+      "look": "neutral, calm composed gaze, holding her red book"
+    },
+    "tech-sighing": {
+      "look": "sighing, eyes closed, mouth open in a small round breath"
+    },
+    "tech-flustered": {
+      "look": "flustered, nervous sweat drop, eyes wide, mouth open"
+    },
+    "pajamas-neutral": {
+      "look": "neutral, composed gaze, one hand at her collar"
+    },
+    "pajamas-happy": {
+      "look": "happy, bright eyes, warm open smile"
+    },
+    "pajamas-angry": {
+      "look": "angry, furrowed brows, sharp glare, lips pressed"
+    },
+    "swimsuit-neutral": {
+      "look": "neutral, calm gaze, gentle expression"
+    },
+    "swimsuit-gloomy": {
+      "look": "gloomy, eyes shut, dark dread lines over her brow"
+    },
+    "swimsuit-worried": {
+      "look": "worried, drooping brows, sweat drop, lips slightly parted"
+    },
+    "cafe-neutral": {
+      "look": "neutral, soft blushing gaze, head tilted slightly"
+    },
+    "cafe-flustered": {
+      "look": "flustered, sweat drop on cheek, mouth slightly open"
+    },
+    "cafe-surprised": {
+      "look": "surprised, blushing lightly, mouth open in a small o"
+    },
+    "iris-coffee-time": {
+      "look": "content, eyes shut smiling peacefully while sipping a steaming cup of coffee, text reads 'COFFEE TIME~'"
+    }
+  }
+}

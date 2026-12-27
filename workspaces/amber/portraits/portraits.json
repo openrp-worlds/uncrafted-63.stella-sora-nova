@@ -1,0 +1,41 @@
+{
+  "eyeline": 0.115,
+  "placement": {
+    "": {
+      "centre": 0.505,
+      "floor": 0.997,
+      "eyes": 0.115,
+      "scale": 0.75
+    },
+    "penguin": {
+      "centre": 0.441,
+      "floor": 0.999,
+      "eyes": 0.115,
+      "scale": 0.87
+    },
+    "dress": {
+      "centre": 0.499,
+      "floor": 0.998,
+      "eyes": 0.115,
+      "scale": 0.78
+    },
+    "swimsuit": {
+      "centre": 0.574,
+      "floor": 0.998,
+      "eyes": 0.115,
+      "scale": 0.79
+    },
+    "pajamas": {
+      "centre": 0.574,
+      "floor": 0.999,
+      "eyes": 0.115,
+      "scale": 0.77
+    },
+    "casual": {
+      "centre": 0.514,
+      "floor": 1,
+      "eyes": 0.115,
+      "scale": 0.78
+    }
+  }
+}

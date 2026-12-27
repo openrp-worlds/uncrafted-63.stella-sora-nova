@@ -1,0 +1,94 @@
+{
+  "outfits": {
+    "formal": "a black and gold formal evening dress with her hair up in a black bow",
+    "cloak": "a thick white hooded cloak and blue scarf",
+    "bath": "a white bath towel with a folded towel and rubber duck perched on her head",
+    "scout": "a green and brown scout uniform",
+    "swimsuit": "a white and blue summer bikini",
+    "pajamas": "a white ruffled sleep top, light-blue shorts, and a blue sleep mask on her head",
+    "christmas": "her black and blue dress topped with a red Santa hat"
+  },
+  "stickers": {
+    "neutral": {
+      "look": "neutral, bright blue eyes, lips slightly parted, one hand raised"
+    },
+    "texting": {
+      "look": "texting, glancing down slightly, holding a blue smartphone with a chess-piece keychain"
+    },
+    "thinking": {
+      "look": "thinking, steady blue eyes, one gloved finger resting near her chin"
+    },
+    "gloomy": {
+      "look": "gloomy, shadowed eyes looking exhausted, lips parted, one hand raised"
+    },
+    "sighing": {
+      "look": "sighing, eyes closed, mouth open in an exhale"
+    },
+    "deadpan": {
+      "look": "deadpan, half-lidded unimpressed stare, closed mouth"
+    },
+    "winking": {
+      "look": "winking, one eye closed, lips slightly parted"
+    },
+    "smug": {
+      "look": "smug, winking with a cheeky fanged grin and tiny sweat drop"
+    },
+    "annoyed": {
+      "look": "annoyed, furrowed brows, sharp sideways glare"
+    },
+    "happy": {
+      "look": "happy, bright blue eyes, warm gentle smile"
+    },
+    "formal-neutral": {
+      "look": "neutral, bright blue eyes, lips parted, one hand raised"
+    },
+    "formal-winking": {
+      "look": "winking, one eye closed, playful expression"
+    },
+    "cloak-flustered": {
+      "look": "flustered, tiny sweat drop, eyes wide above the blue scarf"
+    },
+    "cloak-happy": {
+      "look": "happy, bright smile peeking above the blue scarf"
+    },
+    "bath-neutral": {
+      "look": "neutral, bright blue eyes, finger near her chin, duck on her head"
+    },
+    "bath-winking": {
+      "look": "winking, one eye closed, relaxed expression, duck on her head"
+    },
+    "scout-neutral": {
+      "look": "neutral, bright blue eyes, one hand raised"
+    },
+    "scout-winking": {
+      "look": "winking, one eye closed, playful look"
+    },
+    "swimsuit-neutral": {
+      "look": "neutral, bright blue eyes, lips slightly parted"
+    },
+    "swimsuit-winking": {
+      "look": "winking, one eye closed, relaxed expression"
+    },
+    "swimsuit-happy": {
+      "look": "happy, bright eyes, warm gentle smile"
+    },
+    "pajamas-neutral": {
+      "look": "neutral, calm blue eyes, sleep mask perched on her head"
+    },
+    "pajamas-winking": {
+      "look": "winking, one eye closed, sleepy relaxed look"
+    },
+    "pajamas-happy": {
+      "look": "happy, gentle warm smile"
+    },
+    "christmas-neutral": {
+      "look": "neutral, steady blue eyes, finger near her chin, wearing a Santa hat"
+    },
+    "christmas-winking": {
+      "look": "winking, one eye closed, finger near her chin, wearing a Santa hat"
+    },
+    "christmas-happy": {
+      "look": "happy, warm gentle smile, wearing a Santa hat"
+    }
+  }
+}
