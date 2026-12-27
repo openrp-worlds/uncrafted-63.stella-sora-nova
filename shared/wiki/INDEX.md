@@ -29,7 +29,8 @@ their way around. Characters never read it, and the memory index skips it.
 `ashwind_clan`, `petal_bloom_guild`, `white_cat_troupe`, `desert_scorpions`,
 `goodwind_homecare`, `post_haste`, `trekker_association`, `imperial_guard`,
 `nocturn_eterna`, `neo_grace`, `scarlet_sights_media`, `creta_trading`,
-`the_night_watch`, `filanis_court`.
+`the_night_watch`, `filanis_court`, `baize_bureau`, `fenghuang_diner`,
+`yunji_studio`, `monolith_employees`, `deepsea_finance`, `omnisky_aegis`.
 
 ## The Map
 
@@ -48,10 +49,18 @@ their way around. Characters never read it, and the memory index skips it.
 
 ## The Cast
 
-- `characters/`: 11 pages:
-  - **Simulated (10):** `tyrant-male`, `tyrant-female`, `amber`, `iris`,
-    `noya`, `firstlight-noya`, `elis`, `leita`, `lulu`, `coppelius`.
-  - **Background NPC (1):** `olympia` (Archon Olympia).
+- `characters/`: **115 pages** total:
+  - **Simulated (55):** Core New Star Guild (`tyrant-male`, `tyrant-female`,
+    `amber`, `iris`, `noya`), Filanis cast (`firstlight-noya`, `elis`, `leita`,
+    `lulu`, `coppelius`), all 37 remaining distinct playable Trekkers across
+    Nova's guilds and freelancers (merging seasonal skins into their base
+    characters), plus 8 major recurring story NPCs (`angie`, `bastelina`,
+    `nyx`, `hazana`, `benito`, `portia`, `bernina`, `virigia`).
+  - **Background World Wiki NPCs (60):** `olympia` plus 59 supporting,
+    off-stage, deceased, or minor named NPCs from the wiki (including `vita`,
+    `beatrixa`, `darcia`, `feagin`, `aeloria`, `albedo`, `matilda`, `narida`,
+    and others) with no workspaces so they stay referenceable without agent
+    overhead.
 - `systemAgent`: `iris`; `defaultUserCharacter`: `tyrant-male`.
 
 ## Art & Sprite Sources
