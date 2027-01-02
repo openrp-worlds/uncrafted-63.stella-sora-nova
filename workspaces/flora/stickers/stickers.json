@@ -1,7 +1,43 @@
 {
   "stickers": {
     "neutral": {
-      "look": "neutral, calm everyday expression"
+      "look": "neutral, sparkling cyan eyes and playful magician smile"
+    },
+    "happy": {
+      "look": "happy, bright open theatrical smile"
+    },
+    "winking": {
+      "look": "winking, charming stage wink with confident grin"
+    },
+    "smug": {
+      "look": "smug, teasing half-lidded grin"
+    },
+    "surprised": {
+      "look": "surprised, wide bright eyes and open mouth"
+    },
+    "worried": {
+      "look": "worried, upturned brows and soft apologetic pout"
+    },
+    "laughing": {
+      "look": "laughing, eyes shut in buoyant theatrical laughter"
+    },
+    "thinking": {
+      "look": "thinking, sideways mischievous glance"
+    },
+    "playful": {
+      "look": "playful, winking with open cheeky cheer"
+    },
+    "calm": {
+      "look": "calm, eyes closed in serene smile"
+    },
+    "bored-lean": {
+      "look": "unimpressed, leaning back with a deadpan side-eye and tiny sigh"
+    },
+    "cheeky-wink": {
+      "look": "playful, blowing a cheeky kiss surrounded by pink hearts"
+    },
+    "phone-giggle": {
+      "look": "amused, giggling behind her phone with floating hearts"
     }
   }
 }

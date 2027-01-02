@@ -1,7 +1,61 @@
 {
   "stickers": {
     "neutral": {
-      "look": "neutral, calm everyday expression"
+      "look": "neutral, sharp golden eyes and confident cheeky grin"
+    },
+    "laughing": {
+      "look": "laughing, wide open boastful grin"
+    },
+    "smug": {
+      "look": "smug, eyes shut in a triumphant chuunibyou smirk"
+    },
+    "happy": {
+      "look": "happy, bright playful cat-like grin"
+    },
+    "annoyed": {
+      "look": "annoyed, furrowed brows and sharp irritated glare"
+    },
+    "excited": {
+      "look": "excited, eyes squeezed shut in an energetic cheer"
+    },
+    "shocked": {
+      "look": "shocked, blank white wide eyes and gaping jaw"
+    },
+    "dizzy": {
+      "look": "dizzy, spiral eyes and wavy overwhelmed mouth"
+    },
+    "winking": {
+      "look": "winking, cheeky wink with a confident smirk"
+    },
+    "angry": {
+      "look": "angry, sharp scowl shouting indignantly"
+    },
+    "confused": {
+      "look": "confused, wide blank eyes and puzzled frown"
+    },
+    "pixel-grin": {
+      "look": "smug, pixel-art portrait flashing a playful grin"
+    },
+    "pixel-sparkle": {
+      "look": "excited, pixel-art chibi with eyes squeezed shut and yellow sparkles"
+    },
+    "pixel-stare": {
+      "look": "deadpan, pixel-art portrait staring straight ahead"
+    },
+    "pixel-me": {
+      "look": "flustered, pixel-art chibi blinking innocently, text reads \"Me...?\""
+    },
+    "dark-pose": {
+      "look": "theatrical, holding one hand over her eye in a dramatic chuunibyou pose"
+    },
+    "jaw-drop": {
+      "look": "shocked, jaw dropped wide open in cartoonish disbelief"
+    },
+    "licking-lips": {
+      "look": "mischievous, sticking her tongue out slyly eyeing snacks"
+    },
+    "caught-by-cap": {
+      "look": "busted, grinning awkwardly while Kasimira grabs her by the collar"
     }
   }
 }

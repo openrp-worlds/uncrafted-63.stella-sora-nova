@@ -1,7 +1,28 @@
 {
   "stickers": {
     "neutral": {
-      "look": "neutral, calm everyday expression"
+      "look": "neutral, sharp golden eyes and bold confident smirk"
+    },
+    "laughing": {
+      "look": "laughing, eyes shut in a cocky triumphant laugh"
+    },
+    "happy": {
+      "look": "happy, fierce pleased grin"
+    },
+    "smug": {
+      "look": "smug, wide sharp-toothed desert-boss grin"
+    },
+    "angry": {
+      "look": "angry, shouting fiercely with furrowed brows"
+    },
+    "annoyed": {
+      "look": "annoyed, narrowed scowl and irritated frown"
+    },
+    "calm": {
+      "look": "calm, eyes closed in guarded quiet"
+    },
+    "menacing": {
+      "look": "menacing, shadowed brow with cold hostile glare"
     }
   }
 }

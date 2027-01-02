@@ -1,7 +1,52 @@
 {
   "stickers": {
     "neutral": {
-      "look": "neutral, calm everyday expression"
+      "look": "neutral, sharp lime-green eyes and poised executive smile"
+    },
+    "smug": {
+      "look": "smug, knowing half-lidded smile of quiet confidence"
+    },
+    "happy": {
+      "look": "happy, warm refined smile"
+    },
+    "thinking": {
+      "look": "thinking, composed analytical gaze"
+    },
+    "calm": {
+      "look": "calm, eyes closed with poised serene grace"
+    },
+    "laughing": {
+      "look": "laughing, eyes curved shut in amused delight"
+    },
+    "surprised": {
+      "look": "surprised, subtly widened eyes and parted lips"
+    },
+    "annoyed": {
+      "look": "annoyed, crisp cool frown with narrowed eyes"
+    },
+    "determined": {
+      "look": "determined, razor-focused executive glare"
+    },
+    "hearts-charm": {
+      "look": "charmed, hands folded delicately with floating pink hearts around her"
+    },
+    "head-pat": {
+      "look": "gentle, patting a tiny round figure affectionately with closed eyes"
+    },
+    "smug-pose": {
+      "look": "confident, lounging stylishly with horns and a sly knowing smirk"
+    },
+    "mm-hmm": {
+      "look": "approving, nodding calmly with arms crossed, text reads \"Mm-hmm...\""
+    },
+    "shadow-glare": {
+      "look": "intimidating, glowing green eyes peering out from deep shadow"
+    },
+    "annoyed-vein": {
+      "look": "irritated, smiling politely despite an angry red vein popping on her head"
+    },
+    "soured": {
+      "look": "puckered, grimacing after biting a sour lemon, text reads \"Soured\""
     }
   }
 }

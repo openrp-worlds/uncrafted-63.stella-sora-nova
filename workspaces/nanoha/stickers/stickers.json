@@ -1,7 +1,43 @@
 {
   "stickers": {
     "neutral": {
-      "look": "neutral, calm everyday expression"
+      "look": "neutral, serene sapphire eyes and immaculate polite maid smile"
+    },
+    "happy": {
+      "look": "happy, eyes closed in a warm gentle smile"
+    },
+    "calm": {
+      "look": "calm, quiet composed courtesy"
+    },
+    "surprised": {
+      "look": "surprised, widened eyes and small open mouth"
+    },
+    "sighing": {
+      "look": "sighing, eyes closed in polite patience"
+    },
+    "worried": {
+      "look": "worried, softly furrowed brows and quiet concern"
+    },
+    "determined": {
+      "look": "determined, razor-focused ninja-maid poise"
+    },
+    "shy": {
+      "look": "shy, faint blush with soft gentle gaze"
+    },
+    "laughing": {
+      "look": "laughing, warm beaming closed-eye smile"
+    },
+    "salute-smile": {
+      "look": "polite, saluting cheerfully beside a bright sunflower"
+    },
+    "question-tilt": {
+      "look": "curious, tilting her head gently next to a big purple question mark"
+    },
+    "loving-hands": {
+      "look": "warm, clasping her hands near her heart with floating pink hearts"
+    },
+    "piece-of-cake": {
+      "look": "cheerful, serving a frosted cake slice with a wink, text reads \"A Piece of Cake!\""
     }
   }
 }

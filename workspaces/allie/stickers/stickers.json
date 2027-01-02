@@ -1,7 +1,46 @@
 {
   "stickers": {
     "neutral": {
-      "look": "neutral, calm everyday expression"
+      "look": "neutral, gentle green eyes and a soft motherly smile"
+    },
+    "happy": {
+      "look": "happy, eyes closed in a warm serene smile"
+    },
+    "calm": {
+      "look": "calm, quiet composed gaze with a faint closed smile"
+    },
+    "worried": {
+      "look": "worried, brows knitted slightly in gentle concern"
+    },
+    "laughing": {
+      "look": "laughing, eyes shut warmly with an open cheerful smile"
+    },
+    "surprised": {
+      "look": "surprised, wide green eyes and small parted lips"
+    },
+    "sighing": {
+      "look": "sighing, eyes closed with softly furrowed brows"
+    },
+    "determined": {
+      "look": "determined, steady sharp gaze with calm resolve"
+    },
+    "sad": {
+      "look": "sad, downcast eyes and quiet sorrowful frown"
+    },
+    "winking": {
+      "look": "winking, playful warm smile with one eye closed"
+    },
+    "blushing-hug": {
+      "look": "warmly blushing with eyes closed, hands clasped near her chin amid soft sparkles"
+    },
+    "danger-glare": {
+      "look": "menacing, glowing red eye with a sharp kitchen knife raised, text reads \"Danger\""
+    },
+    "cake-treat": {
+      "look": "content, eyes closed happily behind a frosted strawberry cake with a fork"
+    },
+    "floating-relax": {
+      "look": "relaxed, floating happily surrounded by tiny halos and sparkling ribbons"
     }
   }
 }

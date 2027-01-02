@@ -1,7 +1,55 @@
 {
   "stickers": {
     "neutral": {
-      "look": "neutral, calm everyday expression"
+      "look": "neutral, composed crimson eyes beneath her cap visor"
+    },
+    "calm": {
+      "look": "calm, eyes closed in disciplined composure"
+    },
+    "gloomy": {
+      "look": "gloomy, dark vertical shadow lines over her brow in quiet dread"
+    },
+    "happy": {
+      "look": "happy, soft dignified closed-mouth smile"
+    },
+    "surprised": {
+      "look": "surprised, widened eyes and small parted mouth"
+    },
+    "determined": {
+      "look": "determined, firm focused gaze of unwavering duty"
+    },
+    "worried": {
+      "look": "worried, furrowed brows and serious frown"
+    },
+    "sighing": {
+      "look": "sighing, eyes closed with a quiet troubled breath"
+    },
+    "menacing": {
+      "look": "menacing, upper face completely shadowed under her cap brim"
+    },
+    "snack-bliss": {
+      "look": "happy, munching happily with rosy cheeks and sparkles"
+    },
+    "wide-stare": {
+      "look": "startled, staring intently with wide glistening crimson eyes"
+    },
+    "me-point": {
+      "look": "surprised, pointing at herself in polite confusion, text reads \"Me?\""
+    },
+    "slumped-box": {
+      "look": "tired, resting her head flat onto a delivery box in exhaustion"
+    },
+    "loading": {
+      "look": "blank, staring emptily while a loading spinner rotates above her head"
+    },
+    "gift-hold": {
+      "look": "gentle, offering a wrapped present with quiet earnestness"
+    },
+    "gift-lift": {
+      "look": "proud, holding a wrapped gift high in one hand"
+    },
+    "chin-think": {
+      "look": "thoughtful, resting a finger on her chin in quiet contemplation"
     }
   }
 }

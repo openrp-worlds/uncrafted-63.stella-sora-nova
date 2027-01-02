@@ -1,7 +1,46 @@
 {
   "stickers": {
     "neutral": {
-      "look": "neutral, calm everyday expression"
+      "look": "neutral, gentle violet eyes and warm noble smile"
+    },
+    "happy": {
+      "look": "happy, eyes closed in a bright innocent smile"
+    },
+    "curious": {
+      "look": "curious, wide sparkling eyes and small open mouth"
+    },
+    "laughing": {
+      "look": "laughing, eyes curved shut with joyful open grin"
+    },
+    "worried": {
+      "look": "worried, upturned brows and gentle concern"
+    },
+    "calm": {
+      "look": "calm, eyes closed softly in quiet reflection"
+    },
+    "shy": {
+      "look": "shy, light blush on cheeks with earnest sweet gaze"
+    },
+    "winking": {
+      "look": "winking, playful cheerful wink"
+    },
+    "determined": {
+      "look": "determined, steady resolute violet eyes"
+    },
+    "sad": {
+      "look": "sad, eyes shut softly with drooping brows"
+    },
+    "sparkle-plea": {
+      "look": "delighted, hands clasped under her chin with big sparkling eyes"
+    },
+    "tea-sip": {
+      "look": "poised, delicately sipping from a teacup with calm half-lidded eyes"
+    },
+    "im-out": {
+      "look": "dramatic, hanging limply from a rope looking done, text reads \"I'm out\""
+    },
+    "painting": {
+      "look": "focused, holding a paintbrush and palette with earnest eyes, text reads \"Painting...\""
     }
   }
 }

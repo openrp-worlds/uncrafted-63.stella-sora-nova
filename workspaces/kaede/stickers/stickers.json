@@ -1,7 +1,43 @@
 {
   "stickers": {
     "neutral": {
-      "look": "neutral, calm everyday expression"
+      "look": "neutral, gentle blue eyes and warm caring smile"
+    },
+    "happy": {
+      "look": "happy, eyes closed in a tender big-sister smile"
+    },
+    "laughing": {
+      "look": "laughing, eyes curved shut with bright open grin"
+    },
+    "calm": {
+      "look": "calm, reassuring serene closed-mouth smile"
+    },
+    "surprised": {
+      "look": "surprised, wide blue eyes and startled small mouth"
+    },
+    "worried": {
+      "look": "worried, soft furrowed brows in motherly concern"
+    },
+    "sighing": {
+      "look": "sighing, eyes closed with a patient weary breath"
+    },
+    "shy": {
+      "look": "shy, light rosy blush with warm eyes"
+    },
+    "annoyed": {
+      "look": "annoyed, quiet stern look that warns not to push her temper"
+    },
+    "sparkle-joy": {
+      "look": "overjoyed, clasping her fists together with starry sparkling eyes"
+    },
+    "blanket-cozy": {
+      "look": "cozy, smiling happily tucked snugly under a fluffy white blanket"
+    },
+    "open-arms": {
+      "look": "welcoming, stretching both arms wide with a warm sunny grin"
+    },
+    "gentle-nod": {
+      "look": "calm, giving a soft reassuring big-sister smile"
     }
   }
 }

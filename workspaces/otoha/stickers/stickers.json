@@ -1,7 +1,40 @@
 {
   "stickers": {
     "neutral": {
-      "look": "neutral, calm everyday expression"
+      "look": "neutral, cool serene blue eyes and enigmatic faint smile"
+    },
+    "calm": {
+      "look": "calm, eyes closed in moonlit stillness"
+    },
+    "winking": {
+      "look": "winking, silky teasing wink"
+    },
+    "sighing": {
+      "look": "sighing, eyes closed with slight pensive poise"
+    },
+    "smug": {
+      "look": "smug, poised sideways calculating smile"
+    },
+    "playful": {
+      "look": "playful, cheeky tongue-out teasing look"
+    },
+    "determined": {
+      "look": "determined, cool lethal focus"
+    },
+    "shy": {
+      "look": "shy, faint delicate blush with closed eyes"
+    },
+    "shush": {
+      "look": "secretive, holding a finger softly to her lips with a cool gaze"
+    },
+    "sigh-sweep": {
+      "look": "weary, wiping her brow lightly with eyes closed"
+    },
+    "tea-offer": {
+      "look": "graceful, smiling warmly while offering a blue teacup"
+    },
+    "umbrella-blade": {
+      "look": "cool, posing sharply with her bladed umbrella spinning sparks"
     }
   }
 }

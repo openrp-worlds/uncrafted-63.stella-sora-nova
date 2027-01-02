@@ -2,10 +2,48 @@
   "eyeline": 0.12,
   "placement": {
     "": {
-      "centre": 0.471,
+      "centre": 0.499,
       "floor": 0.999,
       "eyes": 0.12,
-      "scale": 0.8
+      "scale": 0.8,
+      "sticker": [
+        79,
+        0,
+        578
+      ]
+    }
+  },
+  "patches": {
+    "neutral": {
+      "on": "neutral"
+    },
+    "happy": {
+      "on": "neutral",
+      "at": [
+        328,
+        144
+      ]
+    },
+    "annoyed": {
+      "on": "neutral",
+      "at": [
+        336,
+        144
+      ]
+    },
+    "sleepy": {
+      "on": "neutral",
+      "at": [
+        328,
+        160
+      ]
+    },
+    "surprised": {
+      "on": "neutral",
+      "at": [
+        240,
+        0
+      ]
     }
   }
 }

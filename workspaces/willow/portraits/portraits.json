@@ -2,10 +2,125 @@
   "eyeline": 0.12,
   "placement": {
     "": {
-      "centre": 0.458,
+      "centre": 0.499,
       "floor": 0.998,
       "eyes": 0.12,
-      "scale": 0.79
+      "scale": 0.8,
+      "sticker": [
+        201,
+        26,
+        334
+      ]
+    },
+    "swimsuit": {
+      "centre": 0.499,
+      "floor": 0.999,
+      "eyes": 0.12,
+      "scale": 0.81,
+      "sticker": [
+        393,
+        58,
+        334
+      ]
+    }
+  },
+  "patches": {
+    "neutral": {
+      "on": "neutral"
+    },
+    "calm": {
+      "on": "neutral",
+      "at": [
+        280,
+        176
+      ]
+    },
+    "happy": {
+      "on": "neutral",
+      "at": [
+        280,
+        136
+      ]
+    },
+    "deadpan": {
+      "on": "neutral",
+      "at": [
+        280,
+        136
+      ]
+    },
+    "gloomy": {
+      "on": "neutral",
+      "at": [
+        288,
+        136
+      ]
+    },
+    "laughing": {
+      "on": "neutral",
+      "at": [
+        280,
+        176
+      ]
+    },
+    "menacing": {
+      "on": "neutral",
+      "at": [
+        288,
+        136
+      ]
+    },
+    "sighing": {
+      "on": "neutral",
+      "at": [
+        280,
+        136
+      ]
+    },
+    "surprised": {
+      "on": "neutral",
+      "at": [
+        288,
+        136
+      ]
+    },
+    "worried": {
+      "on": "neutral",
+      "at": [
+        280,
+        136
+      ]
+    },
+    "swimsuit-neutral": {
+      "on": "swimsuit-neutral"
+    },
+    "swimsuit-happy": {
+      "on": "swimsuit-neutral",
+      "at": [
+        472,
+        176
+      ]
+    },
+    "swimsuit-laughing": {
+      "on": "swimsuit-neutral",
+      "at": [
+        472,
+        176
+      ]
+    },
+    "swimsuit-menacing": {
+      "on": "swimsuit-neutral",
+      "at": [
+        472,
+        176
+      ]
+    },
+    "swimsuit-winking": {
+      "on": "swimsuit-neutral",
+      "at": [
+        472,
+        208
+      ]
     }
   }
 }

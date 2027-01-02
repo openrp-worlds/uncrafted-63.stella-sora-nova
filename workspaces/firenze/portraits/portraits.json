@@ -1,0 +1,77 @@
+{
+  "eyeline": 0.12,
+  "placement": {
+    "": {
+      "centre": 0.5,
+      "floor": 1,
+      "eyes": 0.12,
+      "scale": 0.77,
+      "sticker": [
+        358,
+        0,
+        380
+      ]
+    }
+  },
+  "patches": {
+    "neutral": {
+      "on": "neutral"
+    },
+    "calm": {
+      "on": "neutral",
+      "at": [
+        448,
+        160
+      ]
+    },
+    "happy": {
+      "on": "neutral",
+      "at": [
+        448,
+        152
+      ]
+    },
+    "annoyed": {
+      "on": "neutral",
+      "at": [
+        448,
+        152
+      ]
+    },
+    "determined": {
+      "on": "neutral",
+      "at": [
+        456,
+        152
+      ]
+    },
+    "laughing": {
+      "on": "neutral",
+      "at": [
+        448,
+        160
+      ]
+    },
+    "smug": {
+      "on": "neutral",
+      "at": [
+        448,
+        152
+      ]
+    },
+    "surprised": {
+      "on": "neutral",
+      "at": [
+        448,
+        152
+      ]
+    },
+    "thinking": {
+      "on": "neutral",
+      "at": [
+        448,
+        152
+      ]
+    }
+  }
+}

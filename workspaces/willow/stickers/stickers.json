@@ -1,7 +1,70 @@
 {
+  "outfits": {
+    "swimsuit": "a summer swimsuit with pink sunglasses perched on her head"
+  },
   "stickers": {
     "neutral": {
-      "look": "neutral, calm everyday expression"
+      "look": "neutral, gentle violet eyes and warm reassuring smile"
+    },
+    "calm": {
+      "look": "calm, eyes closed in serene big-sister composure"
+    },
+    "happy": {
+      "look": "happy, soft affectionate smile"
+    },
+    "laughing": {
+      "look": "laughing, eyes curved shut in warm open laughter"
+    },
+    "menacing": {
+      "look": "menacing, shadowed brow with terrifyingly calm scolding stare"
+    },
+    "worried": {
+      "look": "worried, softly furrowed brows and uneasy frown"
+    },
+    "surprised": {
+      "look": "surprised, widened eyes and small open mouth"
+    },
+    "sighing": {
+      "look": "sighing, eyes closed in quiet overworked fatigue"
+    },
+    "gloomy": {
+      "look": "gloomy, dark vertical shadow lines and sweat drop in sheer exasperation"
+    },
+    "deadpan": {
+      "look": "deadpan, flat unimpressed stare at another ridiculous resume"
+    },
+    "swimsuit-neutral": {
+      "look": "neutral, gentle relaxed smile in her swimsuit"
+    },
+    "swimsuit-winking": {
+      "look": "winking, playful sunny wink in her swimsuit"
+    },
+    "swimsuit-happy": {
+      "look": "happy, bright open vacation smile in her swimsuit"
+    },
+    "swimsuit-laughing": {
+      "look": "laughing, eyes curved shut in joyful holiday laughter in her swimsuit"
+    },
+    "swimsuit-menacing": {
+      "look": "menacing, shadowed scolding glare in her swimsuit"
+    },
+    "beach-dive": {
+      "look": "playful, diving cheerfully across the beach"
+    },
+    "doodle-cheer": {
+      "look": "silly, cute chibi doodle raising both paws in sunglasses"
+    },
+    "sand-rest": {
+      "look": "relaxed, lounging quietly on warm golden beach sand"
+    },
+    "ocean-float": {
+      "look": "peaceful, floating happily across gentle blue waves"
+    },
+    "sunglasses-cool": {
+      "look": "cool, chibi standing calmly with pink sunglasses on her head"
+    },
+    "wave-splash": {
+      "look": "playful, splashing up out of clear summer ocean waves"
     }
   }
 }

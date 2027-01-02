@@ -1,7 +1,28 @@
 {
   "stickers": {
     "neutral": {
-      "look": "neutral, calm everyday expression"
+      "look": "neutral, cool violet eyes and dry composed smirk"
+    },
+    "calm": {
+      "look": "calm, eyes closed in impassive poise"
+    },
+    "smug": {
+      "look": "smug, amused sardonic grin"
+    },
+    "laughing": {
+      "look": "laughing, eyes shut in rare genuine amusement"
+    },
+    "thinking": {
+      "look": "thinking, analytical sideways glance"
+    },
+    "happy": {
+      "look": "happy, soft closed-eye smile"
+    },
+    "annoyed": {
+      "look": "annoyed, flat cool frown with narrowed eyes"
+    },
+    "surprised": {
+      "look": "surprised, wide eyes and small open mouth"
     }
   }
 }

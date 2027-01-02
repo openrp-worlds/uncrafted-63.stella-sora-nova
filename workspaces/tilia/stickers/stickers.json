@@ -1,7 +1,46 @@
 {
   "stickers": {
     "neutral": {
-      "look": "neutral, calm everyday expression"
+      "look": "neutral, bright earnest crimson eyes and righteous smile"
+    },
+    "happy": {
+      "look": "happy, glowing confident smile"
+    },
+    "laughing": {
+      "look": "laughing, eyes curved shut in heroic cheer"
+    },
+    "worried": {
+      "look": "worried, troubled brows and uneasy open mouth"
+    },
+    "surprised": {
+      "look": "surprised, wide startled eyes and small o-mouth"
+    },
+    "determined": {
+      "look": "determined, fierce noble knightly glare"
+    },
+    "calm": {
+      "look": "calm, eyes closed in solemn knightly resolve"
+    },
+    "flustered": {
+      "look": "flustered, eyes squeezed into tight >< marks in embarrassed panic"
+    },
+    "fighting": {
+      "look": "encouraging, raising both fists earnestly, text reads \"Fighting!\""
+    },
+    "eager-closeup": {
+      "look": "enthusiastic, leaning close with giant sparkling crimson eyes"
+    },
+    "stop-halt": {
+      "look": "firm, holding a palm straight forward, text reads \"STOP\""
+    },
+    "joy-cheer": {
+      "look": "elated, cheering with >< eyes and joyful sparkles"
+    },
+    "badge-pride": {
+      "look": "proud, holding up her Imperial Guard badge against sunburst lines"
+    },
+    "scooter-coming": {
+      "look": "heroic, zooming in on her Lapis Eagle scooter, text reads \"Coming!\""
     }
   }
 }

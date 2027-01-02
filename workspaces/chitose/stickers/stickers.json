@@ -1,7 +1,58 @@
 {
   "stickers": {
     "neutral": {
-      "look": "neutral, calm everyday expression"
+      "look": "neutral, serene lavender eyes and tranquil poised expression"
+    },
+    "calm": {
+      "look": "calm, eyes closed peacefully in silent meditation"
+    },
+    "happy": {
+      "look": "happy, gentle subtle closed-mouth smile"
+    },
+    "thinking": {
+      "look": "thinking, quiet contemplative gaze"
+    },
+    "determined": {
+      "look": "determined, steady unwavering gaze sharp as steel"
+    },
+    "worried": {
+      "look": "worried, faintly furrowed brows and quiet concern"
+    },
+    "surprised": {
+      "look": "surprised, eyes slightly widened and lips parted"
+    },
+    "shy": {
+      "look": "shy, soft blush across cheeks with earnest steady eyes"
+    },
+    "sighing": {
+      "look": "sighing, eyes closed with softly knitted brows"
+    },
+    "drinking-tea": {
+      "look": "serene, sipping quietly from a small cup with a gentle sigh"
+    },
+    "stare-door": {
+      "look": "curious, peeking silently from behind a half-open door, text reads \"*STAAARE~*\""
+    },
+    "crouched-gloom": {
+      "look": "dejected, crouching in a dark corner hugging her knees"
+    },
+    "as-you-wish": {
+      "look": "loyal, unsheathing her blade sharply, text reads \"Take him out! / As you wish.\""
+    },
+    "sparkle-spin": {
+      "look": "playful, smiling brightly holding swirling water-wheel flourishes"
+    },
+    "peace-sign": {
+      "look": "cheerful, flashing a cute peace sign with a bright wink"
+    },
+    "blank-blink": {
+      "look": "blank, staring straight ahead with wide round innocent eyes"
+    },
+    "sweating-panic": {
+      "look": "flustered, wide pale eyes and sweat drops in startled dismay"
+    },
+    "holding-cup": {
+      "look": "polite, holding up a teacup calmly in her sharp outfit"
     }
   }
 }

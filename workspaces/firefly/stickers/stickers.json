@@ -1,7 +1,43 @@
 {
   "stickers": {
     "neutral": {
-      "look": "neutral, calm everyday expression"
+      "look": "neutral, calm curious gaze with resting curved ahoge"
+    },
+    "happy": {
+      "look": "happy, delighted expression with ahoge curled into a heart"
+    },
+    "surprised": {
+      "look": "surprised, startled look with ahoge standing straight like an exclamation point"
+    },
+    "angry": {
+      "look": "angry, sharp frown with ahoge jagged like a lightning bolt"
+    },
+    "calm": {
+      "look": "calm, relaxed quiet gaze"
+    },
+    "thinking": {
+      "look": "thinking, puzzled sideways glance"
+    },
+    "sad": {
+      "look": "sad, drooping ahoge and downcast worried eyes"
+    },
+    "shy": {
+      "look": "shy, blushing cheeks with soft averted eyes"
+    },
+    "sleepy": {
+      "look": "sleepy, eyes closed drowsily"
+    },
+    "heart-ahoge": {
+      "look": "content, peeking up warmly with her ahoge shaped into a big heart"
+    },
+    "penguin-peek": {
+      "look": "adorable, peeking wide-eyed out of a plush penguin hood"
+    },
+    "flying-yay": {
+      "look": "ecstatic, soaring upward with arms raised and eyes shining"
+    },
+    "scarf-hide": {
+      "look": "shy, pulling her blue scarf up over her mouth with peeking eyes"
     }
   }
 }

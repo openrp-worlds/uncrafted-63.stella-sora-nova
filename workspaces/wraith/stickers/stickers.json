@@ -1,7 +1,46 @@
 {
   "stickers": {
     "neutral": {
-      "look": "neutral, calm everyday expression"
+      "look": "neutral, calm silver-violet eyes and stoic poised expression"
+    },
+    "calm": {
+      "look": "calm, eyes closed in quiet vigilance"
+    },
+    "annoyed": {
+      "look": "annoyed, cool narrowed stare and slight frown"
+    },
+    "happy": {
+      "look": "happy, subtle rare pleased smile"
+    },
+    "laughing": {
+      "look": "laughing, eyes curved shut in an unexpectedly bright smile"
+    },
+    "excited": {
+      "look": "excited, eyes shut in genuine joyful laugh"
+    },
+    "flustered": {
+      "look": "flustered, uneasy blush and clenched teeth"
+    },
+    "dizzy": {
+      "look": "dizzy, spiral eyes in total confusion"
+    },
+    "menacing": {
+      "look": "menacing, shadowed brow with icy lethal glare"
+    },
+    "shocked": {
+      "look": "shocked, wide hollow eyes and startled yell"
+    },
+    "thumbs-up": {
+      "look": "approving, giving a calm deadpan thumbs-up with closed eyes"
+    },
+    "table-peek": {
+      "look": "quiet, resting her chin silently on the table edge"
+    },
+    "watermelon-eat": {
+      "look": "content, deadpan munching on a bright red slice of watermelon"
+    },
+    "question-blank": {
+      "look": "puzzled, tilting her head calmly next to a blue question mark"
     }
   }
 }

@@ -1,7 +1,40 @@
 {
   "stickers": {
     "neutral": {
-      "look": "neutral, calm everyday expression"
+      "look": "neutral, bright amber eyes peeking from her bangs with an upbeat grin"
+    },
+    "happy": {
+      "look": "happy, cheerful open inventor smile"
+    },
+    "excited": {
+      "look": "excited, wide sparkling eyes gushing with inspiration"
+    },
+    "smug": {
+      "look": "smug, cheeky proud genius smirk"
+    },
+    "laughing": {
+      "look": "laughing, eyes shut in giggly delight"
+    },
+    "thinking": {
+      "look": "thinking, focused gaze sketching an idea"
+    },
+    "surprised": {
+      "look": "surprised, wide startled eyes and open mouth"
+    },
+    "worried": {
+      "look": "worried, slightly knitted brow and pout"
+    },
+    "coming-roll": {
+      "look": "excited, zooming in on her mobile lab chair, text reads \"Coming!\""
+    },
+    "wide-grin": {
+      "look": "delighted, flashing a huge sparkling inventor grin"
+    },
+    "cool-shades": {
+      "look": "cool, wearing a dark eyepatch-style shade posing with her Pie bot"
+    },
+    "starry-awe": {
+      "look": "amazed, staring with giant glowing golden eyes"
     }
   }
 }

@@ -1,7 +1,67 @@
 {
   "stickers": {
     "neutral": {
-      "look": "neutral, calm everyday expression"
+      "look": "neutral, bright blue eyes and cheerful small smile"
+    },
+    "happy": {
+      "look": "happy, eyes closed in a wide sunny grin"
+    },
+    "calm": {
+      "look": "calm, gentle content closed-mouth smile"
+    },
+    "excited": {
+      "look": "excited, wide sparkling blue eyes and bright open grin"
+    },
+    "laughing": {
+      "look": "laughing, eyes squeezed shut in joyful laughter"
+    },
+    "winking": {
+      "look": "winking, cheerful wink with a playful smile"
+    },
+    "worried": {
+      "look": "worried, upturned brows and uneasy frown"
+    },
+    "flustered": {
+      "look": "flustered, blushing cheeks with wide uneasy eyes and wavy mouth"
+    },
+    "sad": {
+      "look": "sad, teary downcast eyes and trembling frown"
+    },
+    "sleepy": {
+      "look": "sleepy, eyes shut softly with a relaxed small mouth"
+    },
+    "pouting": {
+      "look": "pouting, furrowed brows and puffed annoyed expression"
+    },
+    "please": {
+      "look": "pleading, blushing with hands raised excitedly beside Bubble, text reads \"PLEEASEEE\""
+    },
+    "thanks": {
+      "look": "cheerful, holding a cup beside Coco with sparkling eyes, text reads \"THX!\""
+    },
+    "grinning": {
+      "look": "playful, leaning forward with a wide mischievous closed-eye grin"
+    },
+    "tumbled": {
+      "look": "silly, tumbled upside down with fluffy boots and ribbon sticking up"
+    },
+    "starry-eyed": {
+      "look": "amazed, wide sparkling blue eyes with mouth open in wonder"
+    },
+    "tea-wait": {
+      "look": "calm, sitting patiently at a table with Coco nearby"
+    },
+    "cheer-bubble": {
+      "look": "happy, smiling warmly while holding Bubble the puffloon"
+    },
+    "fiery-snack": {
+      "look": "determined, sitting at a table as Coco breathes little flames beside her"
+    },
+    "pointing-bubble": {
+      "look": "playful, winking and pointing proudly toward Bubble"
+    },
+    "hat-smile": {
+      "look": "cheerful, smiling brightly in her round explorer hat"
     }
   }
 }

@@ -1,7 +1,43 @@
 {
   "stickers": {
     "neutral": {
-      "look": "neutral, calm everyday expression"
+      "look": "neutral, quiet wide green eyes and deadpan small mouth"
+    },
+    "calm": {
+      "look": "calm, eyes closed peacefully"
+    },
+    "happy": {
+      "look": "happy, soft gentle closed-mouth smile"
+    },
+    "surprised": {
+      "look": "surprised, eyes slightly widened and small open mouth"
+    },
+    "worried": {
+      "look": "worried, furrowed brows and uneasy frown"
+    },
+    "sleepy": {
+      "look": "sleepy, drowsy closed eyes and relaxed mouth"
+    },
+    "shy": {
+      "look": "shy, rosy blush across cheeks with earnest wide eyes"
+    },
+    "sighing": {
+      "look": "sighing, eyes closed with slight pout"
+    },
+    "flustered": {
+      "look": "flustered, startled open mouth and uneasy eyes"
+    },
+    "determined": {
+      "look": "determined, focused serious glare"
+    },
+    "soda-toast": {
+      "look": "happy, clinking drinks cheerfully beside a blonde companion"
+    },
+    "fishing-chill": {
+      "look": "relaxed, dangling a fishing line calmly while sitting stacked"
+    },
+    "tumble-box": {
+      "look": "clumsy, tumbling comically over a drink cooler"
     }
   }
 }

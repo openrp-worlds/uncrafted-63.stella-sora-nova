@@ -1,7 +1,52 @@
 {
+  "outfits": {
+    "spring": "a festive spring robe with floral hair ornaments"
+  },
   "stickers": {
     "neutral": {
-      "look": "neutral, calm everyday expression"
+      "look": "neutral, cool violet eye and poised enigmatic smile"
+    },
+    "happy": {
+      "look": "happy, warm serene smile with gentle gaze"
+    },
+    "smug": {
+      "look": "smug, half-lidded amused clinical smirk"
+    },
+    "laughing": {
+      "look": "laughing, eyes curved shut in a refined chuckle"
+    },
+    "playful": {
+      "look": "playful, closed-eye grin laced with dark amusement"
+    },
+    "calm": {
+      "look": "calm, eyes peacefully closed in quiet thought"
+    },
+    "surprised": {
+      "look": "surprised, slightly raised brow and small parted mouth"
+    },
+    "worried": {
+      "look": "worried, faintly furrowed brow and serious clinical gaze"
+    },
+    "determined": {
+      "look": "determined, sharp focused violet gaze"
+    },
+    "spring-neutral": {
+      "look": "neutral, serene gaze and subtle smile in her spring robe"
+    },
+    "spring-happy": {
+      "look": "happy, warm relaxed smile in her spring robe"
+    },
+    "spring-winking": {
+      "look": "winking, playful closed-eye smile in her spring robe"
+    },
+    "spring-calm": {
+      "look": "calm, eyes closed peacefully in her spring robe"
+    },
+    "spring-smug": {
+      "look": "smug, half-lidded amused grin in her spring robe"
+    },
+    "spring-worried": {
+      "look": "worried, quiet pensive expression in her spring robe"
     }
   }
 }

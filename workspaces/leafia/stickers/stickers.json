@@ -1,7 +1,55 @@
 {
   "stickers": {
     "neutral": {
-      "look": "neutral, calm everyday expression"
+      "look": "neutral, clear blue surveyor eyes and calm steady look"
+    },
+    "calm": {
+      "look": "calm, eyes closed peacefully"
+    },
+    "happy": {
+      "look": "happy, gentle warm smile"
+    },
+    "surprised": {
+      "look": "surprised, wide eyes and small startled mouth"
+    },
+    "thinking": {
+      "look": "thinking, focused gaze studying routes"
+    },
+    "sighing": {
+      "look": "sighing, eyes closed in weary patience"
+    },
+    "determined": {
+      "look": "determined, crisp confident gaze"
+    },
+    "worried": {
+      "look": "worried, furrowed brows and uneasy frown"
+    },
+    "laughing": {
+      "look": "laughing, eyes curved shut in a soft smile"
+    },
+    "flustered": {
+      "look": "flustered, blushing heavily with seasick or flustered distress"
+    },
+    "binoculars-scout": {
+      "look": "focused, scanning the horizon through binoculars alongside a friend"
+    },
+    "typing-focus": {
+      "look": "flustered, sweating while frantically typing at a desk"
+    },
+    "soul-out": {
+      "look": "seasick, turning pale as a little ghost drifts out of her mouth"
+    },
+    "eye-mask-nap": {
+      "look": "asleep, snoozing peacefully on a pillow wearing a sleep mask"
+    },
+    "map-confused": {
+      "look": "confused, staring intently at a map surrounded by question marks"
+    },
+    "calm-smile": {
+      "look": "content, resting peacefully with a gentle reassuring smile"
+    },
+    "rainbow-sick": {
+      "look": "seasick, hunched miserably with a cartoon rainbow pouring from her mouth"
     }
   }
 }

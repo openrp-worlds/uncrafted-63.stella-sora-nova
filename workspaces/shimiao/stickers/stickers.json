@@ -1,7 +1,43 @@
 {
   "stickers": {
     "neutral": {
-      "look": "neutral, calm everyday expression"
+      "look": "neutral, neat violet eyes behind glasses and composed expression"
+    },
+    "happy": {
+      "look": "happy, subtle pleased closed-mouth smile"
+    },
+    "winking": {
+      "look": "winking, bright cheerful closed-eye smile"
+    },
+    "worried": {
+      "look": "worried, tense upturned brows and uneasy frown"
+    },
+    "surprised": {
+      "look": "surprised, widened eyes behind glasses and open mouth"
+    },
+    "flustered": {
+      "look": "flustered, blushing cheeks with tightly shut eyes"
+    },
+    "calm": {
+      "look": "calm, eyes peacefully closed behind glasses"
+    },
+    "determined": {
+      "look": "determined, crisp disciplined Baize Bureau stare"
+    },
+    "shy": {
+      "look": "shy, soft rosy blush glancing down"
+    },
+    "pixel-point": {
+      "look": "helpful, pixel-art chibi pointing upward politely"
+    },
+    "pixel-gloom": {
+      "look": "gloomy, pixel-art chibi surrounded by dark purple aura"
+    },
+    "pixel-spicy": {
+      "look": "fiery, pixel-art chibi sweating over red chilies, text reads \"Not Spicy!!\""
+    },
+    "pixel-destroy": {
+      "look": "intense, pixel-art chibi glowing darkly, text reads \"Destroy\""
     }
   }
 }

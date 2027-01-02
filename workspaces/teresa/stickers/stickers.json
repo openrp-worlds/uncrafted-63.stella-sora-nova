@@ -1,7 +1,49 @@
 {
   "stickers": {
     "neutral": {
-      "look": "neutral, calm everyday expression"
+      "look": "neutral, lively blue eyes under goggles and cheerful smile"
+    },
+    "laughing": {
+      "look": "laughing, eyes squeezed shut in an infectious big grin"
+    },
+    "calm": {
+      "look": "calm, eyes peacefully closed"
+    },
+    "happy": {
+      "look": "happy, bright open upbeat smile"
+    },
+    "worried": {
+      "look": "worried, upturned brows and uneasy frown"
+    },
+    "shocked": {
+      "look": "shocked, wide blank white eyes in startled disbelief"
+    },
+    "angry": {
+      "look": "angry, furrowed brows and indignant shout"
+    },
+    "surprised": {
+      "look": "surprised, wide startled eyes and open mouth"
+    },
+    "sleepy": {
+      "look": "sleepy, eyes closed softly with relaxed face"
+    },
+    "excited": {
+      "look": "excited, eyes shut tight in an ecstatic cheer"
+    },
+    "you-mad": {
+      "look": "teasing, grinning behind Freesia's back, text reads \"YOU MAD?\""
+    },
+    "teary-scolded": {
+      "look": "apologetic, tearing up dramatically while Freesia looms behind her"
+    },
+    "fish-munch": {
+      "look": "happy, chomping eagerly on a fresh blue fish"
+    },
+    "mimic-chomp": {
+      "look": "startled, getting chomped comically by a treasure mimic chest"
+    },
+    "eyes-pop": {
+      "look": "shocked, eyes popping wildly wide out of her head"
     }
   }
 }

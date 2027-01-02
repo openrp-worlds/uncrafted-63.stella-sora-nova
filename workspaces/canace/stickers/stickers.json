@@ -1,7 +1,49 @@
 {
   "stickers": {
     "neutral": {
-      "look": "neutral, calm everyday expression"
+      "look": "neutral, poised violet eyes behind glasses and calm smile"
+    },
+    "glasses": {
+      "look": "calculating, glasses gleaming opaque white with a composed expression"
+    },
+    "happy": {
+      "look": "happy, warm teacherly smile with gentle eyes"
+    },
+    "thinking": {
+      "look": "thinking, thoughtful downward gaze behind glasses"
+    },
+    "playful": {
+      "look": "playful, amused smirk with bright eyes"
+    },
+    "sleepy": {
+      "look": "sleepy, eyes shut drowsily mid-yawn"
+    },
+    "calm": {
+      "look": "calm, eyes closed in peaceful rest behind glasses"
+    },
+    "surprised": {
+      "look": "surprised, wide eyes and open startled mouth"
+    },
+    "worried": {
+      "look": "worried, furrowed brows in serious academic concern"
+    },
+    "sighing": {
+      "look": "sighing, eyes closed with tired upturned brows"
+    },
+    "laughing": {
+      "look": "laughing, bright open cheerful grin"
+    },
+    "tennis-ready": {
+      "look": "cool, holding a tennis racket wearing a sun visor"
+    },
+    "exhausted-desk": {
+      "look": "exhausted, slumped face-down over a table beside two tennis balls"
+    },
+    "stay-strong": {
+      "look": "encouraging, raising a glowing fist in a visor, text reads \"Stay strong\""
+    },
+    "victory-smile": {
+      "look": "happy, smiling brightly with eyes closed holding her tennis racket"
     }
   }
 }

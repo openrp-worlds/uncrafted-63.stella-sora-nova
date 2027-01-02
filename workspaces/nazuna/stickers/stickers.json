@@ -1,7 +1,139 @@
 {
+  "outfits": {
+    "snowish": "a festive Snowish winter outfit with a brown-and-white beret and fur trim"
+  },
   "stickers": {
     "neutral": {
-      "look": "neutral, calm everyday expression"
+      "look": "neutral, relaxed lavender eyes and easygoing faint smile"
+    },
+    "sleepy": {
+      "look": "sleepy, eyes closed drowsily mid-yawn"
+    },
+    "laughing": {
+      "look": "laughing, eyes curved shut in a carefree grin"
+    },
+    "smug": {
+      "look": "smug, playful half-lidded Prize Lord smirk"
+    },
+    "worried": {
+      "look": "worried, furrowed brows in rare serious focus"
+    },
+    "happy": {
+      "look": "happy, bright open cheerful grin"
+    },
+    "excited": {
+      "look": "excited, lively open smile with sparkling eyes"
+    },
+    "teasing": {
+      "look": "teasing, eyes squeezed shut in mischievous glee"
+    },
+    "surprised": {
+      "look": "surprised, wide eyes and startled open mouth"
+    },
+    "playful": {
+      "look": "playful, big upbeat grin"
+    },
+    "snowish-neutral": {
+      "look": "neutral, easygoing gaze in her Snowish winter outfit"
+    },
+    "snowish-happy": {
+      "look": "happy, closed-eye smile in her Snowish winter outfit"
+    },
+    "snowish-smug": {
+      "look": "smug, playful grin in her Snowish winter outfit"
+    },
+    "snowish-laughing": {
+      "look": "laughing, bright open closed-eye laugh in her Snowish outfit"
+    },
+    "snowish-sleepy": {
+      "look": "sleepy, drowsy closed eyes in her Snowish winter outfit"
+    },
+    "snowish-flustered": {
+      "look": "flustered, tight >< eyes in her Snowish winter outfit"
+    },
+    "magnifying-clue": {
+      "look": "inquisitive, peering closely through a magnifying glass"
+    },
+    "blank-nod": {
+      "look": "calm, blinking mildly with an unbothered expression"
+    },
+    "penguin-walk": {
+      "look": "casual, strolling beside a tiny round penguin plush"
+    },
+    "just-as-planned": {
+      "look": "smug, grinning darkly while holding a penguin, text reads \"Just as planned\""
+    },
+    "is-that-so": {
+      "look": "skeptical, tilting her head slyly, text reads \"Is that so?\""
+    },
+    "plush-pile": {
+      "look": "ecstatic, beaming beneath a stack of adorable plush toys"
+    },
+    "tea-smug": {
+      "look": "relaxed, sipping calmly with eyes closed in contentment"
+    },
+    "hat-smile": {
+      "look": "cheerful, smiling sweetly in her floral hat"
+    },
+    "peace-grin": {
+      "look": "playful, flashing a breezy smile with raised hand"
+    },
+    "snow-chill": {
+      "look": "relaxed, smiling gently in her cozy winter beret"
+    },
+    "closeup-stare": {
+      "look": "curious, leaning right up to the screen with wide lavender eyes"
+    },
+    "cozy-warm": {
+      "look": "warm, breathing gently onto her hands in the winter chill"
+    },
+    "penguin-hug": {
+      "look": "delighted, hugging her plush penguin with eyes closed"
+    },
+    "penguin-nuzzle": {
+      "look": "affectionate, nuzzling happily against her penguin plush"
+    },
+    "side-eye": {
+      "look": "unimpressed, giving a lazy half-lidded sideways glance"
+    },
+    "penguin-hold": {
+      "look": "casual, holding up her penguin plush calmly"
+    },
+    "twirl-cheer": {
+      "look": "playful, spinning cheerfully with arms outstretched"
+    },
+    "smug-grin": {
+      "look": "smug, grinning slyly in her winter beret"
+    },
+    "yawn-tired": {
+      "look": "sleepy, looking drowsy and half-asleep"
+    },
+    "shock-penguin": {
+      "look": "startled, turning pale beside her surprised penguin plush"
+    },
+    "soft-wave": {
+      "look": "friendly, smiling warmly in a relaxed greeting"
+    },
+    "cheer-clap": {
+      "look": "happy, clapping gleefully with sparkling eyes"
+    },
+    "turn-away": {
+      "look": "sulking, turned completely around showing her braids"
+    },
+    "penguin-stack": {
+      "look": "silly, peeking from behind a big penguin plush"
+    },
+    "sweet-blink": {
+      "look": "gentle, smiling calmly with rosy cheeks"
+    },
+    "sweat-smile": {
+      "look": "awkward, smiling nervously with a blue sweat drop"
+    },
+    "flustered-gasp": {
+      "look": "flustered, blushing sharply with a tiny red exclamation"
+    },
+    "dramatic-cry": {
+      "look": "dramatic, bawling comically with wide open mouth"
     }
   }
 }

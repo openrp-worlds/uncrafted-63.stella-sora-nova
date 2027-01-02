@@ -1,7 +1,43 @@
 {
   "stickers": {
     "neutral": {
-      "look": "neutral, calm everyday expression"
+      "look": "neutral, cool golden eyes and steady mercenary poise"
+    },
+    "calm": {
+      "look": "calm, eyes closed in quiet composure"
+    },
+    "happy": {
+      "look": "happy, rare relaxed faint smile"
+    },
+    "smug": {
+      "look": "smug, dry amused half-smile"
+    },
+    "annoyed": {
+      "look": "annoyed, furrowed brows and blunt irritated frown"
+    },
+    "angry": {
+      "look": "angry, sharp battle-hardened scowl"
+    },
+    "surprised": {
+      "look": "surprised, widened eyes and small open mouth"
+    },
+    "worried": {
+      "look": "worried, serious pensive gaze"
+    },
+    "determined": {
+      "look": "determined, fierce unwavering captain glare"
+    },
+    "fortune-purple": {
+      "look": "mystical, peering intently into a glowing fortune orb"
+    },
+    "fortune-shock": {
+      "look": "startled, eyes widening at a reading in her crystal orb"
+    },
+    "fortune-jackpot": {
+      "look": "amazed, rainbow light blasting out of her glowing crystal orb"
+    },
+    "fortune-nap": {
+      "look": "relaxed, dozing serenely while a crystal ball balances on her head"
     }
   }
 }

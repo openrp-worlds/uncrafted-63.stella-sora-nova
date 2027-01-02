@@ -1,7 +1,43 @@
 {
   "stickers": {
     "neutral": {
-      "look": "neutral, calm everyday expression"
+      "look": "neutral, sparkling blue eyes and sunny upbeat smile"
+    },
+    "winking": {
+      "look": "winking, cheerful wink with a bright smile"
+    },
+    "surprised": {
+      "look": "surprised, wide blue eyes and startled mouth"
+    },
+    "happy": {
+      "look": "happy, glowing open cheerful grin"
+    },
+    "laughing": {
+      "look": "laughing, eyes curved shut in joyful laughter"
+    },
+    "calm": {
+      "look": "calm, eyes closed peacefully with gentle smile"
+    },
+    "thinking": {
+      "look": "thinking, curious gaze with mouth slightly open"
+    },
+    "dizzy": {
+      "look": "dizzy, spiral eyes and wavy overwhelmed mouth"
+    },
+    "flustered": {
+      "look": "flustered, blushing wide eyes and alarmed open mouth"
+    },
+    "annoyed": {
+      "look": "annoyed, deadpan half-lidded stare and flat frown"
+    },
+    "questioning": {
+      "look": "curious, tilting her head with a yellow question mark beside her"
+    },
+    "go-delivery": {
+      "look": "energetic, leaping forward off her delivery pack, text reads \"GO!\""
+    },
+    "dizzy-mail": {
+      "look": "overwhelmed, dizzy x-eyes slumped over an envelope"
     }
   }
 }

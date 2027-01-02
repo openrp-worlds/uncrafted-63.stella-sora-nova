@@ -1,7 +1,31 @@
 {
   "stickers": {
     "neutral": {
-      "look": "neutral, calm everyday expression"
+      "look": "neutral, cool calm blue eyes and steady expression"
+    },
+    "calm": {
+      "look": "calm, eyes closed in quiet composure"
+    },
+    "happy": {
+      "look": "happy, relaxed faint smile with gentle eyes"
+    },
+    "surprised": {
+      "look": "surprised, slightly raised brows and open small mouth"
+    },
+    "worried": {
+      "look": "worried, upturned brows and quiet serious concern"
+    },
+    "sighing": {
+      "look": "sighing, eyes closed with a weary frown"
+    },
+    "annoyed": {
+      "look": "annoyed, narrowed cool stare and flat mouth"
+    },
+    "determined": {
+      "look": "determined, sharp focused eyes and firm expression"
+    },
+    "winking": {
+      "look": "winking, easygoing closed-eye smile"
     }
   }
 }

@@ -1,7 +1,31 @@
 {
   "stickers": {
     "neutral": {
-      "look": "neutral, calm everyday expression"
+      "look": "neutral, serene crimson eyes and poised enigmatic smile"
+    },
+    "calm": {
+      "look": "calm, eyes closed with refined composure"
+    },
+    "winking": {
+      "look": "winking, poised alluring wink"
+    },
+    "happy": {
+      "look": "happy, cool graceful smile"
+    },
+    "surprised": {
+      "look": "surprised, rare startled wide eyes and open mouth"
+    },
+    "smug": {
+      "look": "smug, knowing half-lidded analytical smile"
+    },
+    "worried": {
+      "look": "worried, faint furrow of rare disquiet"
+    },
+    "menacing": {
+      "look": "menacing, shadowed upper face with cold unblinking stare"
+    },
+    "mirror-poise": {
+      "look": "serene, posing gracefully beside sparkling stars with a cool smile"
     }
   }
 }

@@ -1,7 +1,58 @@
 {
   "stickers": {
     "neutral": {
-      "look": "neutral, calm everyday expression"
+      "look": "neutral, sharp crimson eyes and poised perfectionist composure"
+    },
+    "calm": {
+      "look": "calm, eyes closed in disciplined focus"
+    },
+    "happy": {
+      "look": "happy, gentle rare relaxed smile"
+    },
+    "surprised": {
+      "look": "surprised, subtly widened eyes and parted lips"
+    },
+    "thinking": {
+      "look": "thinking, serious analytical gaze"
+    },
+    "shy": {
+      "look": "shy, bright rosy blush with flustered earnest eyes"
+    },
+    "sighing": {
+      "look": "sighing, eyes shut with weary tension"
+    },
+    "laughing": {
+      "look": "laughing, eyes curved shut in genuine warm relief"
+    },
+    "angry": {
+      "look": "angry, sharp commanding shout"
+    },
+    "worried": {
+      "look": "worried, furrowed brows carrying heavy responsibility"
+    },
+    "gloomy": {
+      "look": "gloomy, upper face cast completely in shadow"
+    },
+    "march-smile": {
+      "look": "cheerful, smiling warmly in a marching-band hat"
+    },
+    "march-clap": {
+      "look": "encouraging, applauding gently in her red band cap"
+    },
+    "march-wave": {
+      "look": "friendly, waving brightly in her marching uniform"
+    },
+    "tiny-fume": {
+      "look": "annoyed, pouting with angry red marks popping above her head"
+    },
+    "bow-ready": {
+      "look": "focused, poised calmly with her wind weapon drawn"
+    },
+    "overworked-ghost": {
+      "look": "exhausted, pale and sweating as a tiny ghost floats away"
+    },
+    "please-tears": {
+      "look": "pleading, tearing up bashfully with hands clasped, text reads \"Please\""
     }
   }
 }

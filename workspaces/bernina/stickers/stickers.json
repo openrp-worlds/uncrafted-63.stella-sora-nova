@@ -1,7 +1,40 @@
 {
   "stickers": {
     "neutral": {
-      "look": "neutral, calm everyday expression"
+      "look": "neutral, red eyes and sly amused smile"
+    },
+    "smug": {
+      "look": "smug, eyes closed in a self-satisfied teasing grin"
+    },
+    "happy": {
+      "look": "happy, bright open playful smile"
+    },
+    "teasing": {
+      "look": "teasing, half-lidded seductive gaze and wicked grin"
+    },
+    "excited": {
+      "look": "excited, wide eager crimson eyes and open laugh"
+    },
+    "annoyed": {
+      "look": "annoyed, furrowed brows and sharp impatient glare"
+    },
+    "worried": {
+      "look": "worried, slightly narrowed brows and displeased frown"
+    },
+    "menacing": {
+      "look": "menacing, intense dark crimson glare with sharp frown"
+    },
+    "calm": {
+      "look": "calm, serene sly closed-mouth smile"
+    },
+    "cheeky-pose": {
+      "look": "mischievous, sitting with hands clasped and a playful devilish grin"
+    },
+    "duo-heart": {
+      "look": "affectionate, hugging Virigia closely around a glowing red heart"
+    },
+    "all-set": {
+      "look": "confident, striking a stylish pose beside Virigia, text reads \"ALL SET\""
     }
   }
 }

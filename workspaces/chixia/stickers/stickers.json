@@ -1,7 +1,52 @@
 {
   "stickers": {
     "neutral": {
-      "look": "neutral, calm everyday expression"
+      "look": "neutral, bright crimson eyes and confident Xuan Shi smile"
+    },
+    "flustered": {
+      "look": "flustered, eyes squeezed shut with blushing cheeks"
+    },
+    "annoyed": {
+      "look": "annoyed, clenched teeth and indignant glare"
+    },
+    "angry": {
+      "look": "angry, shouting with furrowed brows and open mouth"
+    },
+    "menacing": {
+      "look": "menacing, shadowed upper face with dramatic fierce grin"
+    },
+    "calm": {
+      "look": "calm, eyes closed proudly with a composed smile"
+    },
+    "worried": {
+      "look": "worried, trembling nervous frown and uneasy eyes"
+    },
+    "panicking": {
+      "look": "panicking, shadowed brow, wide terrified eyes, and grimace"
+    },
+    "shocked": {
+      "look": "shocked, wide hollow white eyes and tiny startled mouth"
+    },
+    "laughing": {
+      "look": "laughing, eyes shut happily with rosy cheeks"
+    },
+    "happy": {
+      "look": "happy, bright triumphant open grin"
+    },
+    "gloomy": {
+      "look": "gloomy, entire upper face hidden in dark shadow"
+    },
+    "pixel-smug": {
+      "look": "smug, pixel-art portrait with a confident little grin"
+    },
+    "pixel-shine": {
+      "look": "proud, pixel-art chibi gleaming with bright sparkles"
+    },
+    "pixel-sweat": {
+      "look": "nervous, pixel-art chibi frowning under squiggly gloom lines"
+    },
+    "pixel-stress": {
+      "look": "stressed, pixel-art chibi panicking with fiery aura, text reads \"Stress\""
     }
   }
 }

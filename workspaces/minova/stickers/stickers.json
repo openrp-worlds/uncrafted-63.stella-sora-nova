@@ -1,7 +1,76 @@
 {
   "stickers": {
     "neutral": {
-      "look": "neutral, calm everyday expression"
+      "look": "neutral, bold magenta eyes and lollipop-in-mouth street poise"
+    },
+    "calm": {
+      "look": "calm, eyes closed steadily with her lollipop"
+    },
+    "angry": {
+      "look": "angry, sharp scowling brows and fierce glare"
+    },
+    "menacing": {
+      "look": "menacing, shadowed upper face with intimidating street glare"
+    },
+    "surprised": {
+      "look": "surprised, wide eyes and open mouth"
+    },
+    "laughing": {
+      "look": "laughing, eyes squeezed shut in a cocky grin"
+    },
+    "flustered": {
+      "look": "flustered, deep blush with tiny sweat drops and nervous eyes"
+    },
+    "happy": {
+      "look": "happy, bright warm closed-eye smile"
+    },
+    "worried": {
+      "look": "worried, downturned brows in protective concern"
+    },
+    "shouting": {
+      "look": "shouting, blushing and yelling defensively"
+    },
+    "lets-go": {
+      "look": "hyped, pumping her fist in front of comic burst lines, text reads \"LET'S GO!\""
+    },
+    "ping-me": {
+      "look": "friendly, holding up her phone with a grin, text reads \"PING ME!\""
+    },
+    "blush-melt": {
+      "look": "flustered, cupping her bright red cheeks in embarrassed delight"
+    },
+    "reading-manga": {
+      "look": "absorbed, eagerly reading a manga volume with sparkling eyes"
+    },
+    "shy-fidget": {
+      "look": "shy, poking her index fingers together with a hesitant blush"
+    },
+    "bat-ready": {
+      "look": "tough, resting her baseball bat over her shoulder with a grin"
+    },
+    "skate-go": {
+      "look": "cool, speeding forward on her skateboard, text reads \"Let's Go!\""
+    },
+    "peace-wink": {
+      "look": "cheerful, winking brightly with a confident peace sign"
+    },
+    "fired-up": {
+      "look": "fired-up, fists clenched in front of blazing orange flames"
+    },
+    "nailed-it": {
+      "look": "proud, turning back with a confident thumbs-up, text reads \"Nailed it\""
+    },
+    "pop-in": {
+      "look": "playful, bouncing into frame with lively energy"
+    },
+    "bop-beat": {
+      "look": "vibing, smiling with heart eyes swinging her bat rhythmically"
+    },
+    "manga-peek": {
+      "look": "absorbed, hiding behind an open shojo manga page"
+    },
+    "calm-nod": {
+      "look": "content, closing her eyes with a relaxed cool smile"
     }
   }
 }

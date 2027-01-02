@@ -1,7 +1,34 @@
 {
   "stickers": {
     "neutral": {
-      "look": "neutral, calm everyday expression"
+      "look": "neutral, composed silver eyes and poised unreadable expression"
+    },
+    "calm": {
+      "look": "calm, eyes closed in serene contemplation"
+    },
+    "happy": {
+      "look": "happy, soft knowing smile with relaxed eyes"
+    },
+    "smug": {
+      "look": "smug, half-lidded calculating gaze and subtle smirk"
+    },
+    "surprised": {
+      "look": "surprised, eyes slightly widened and mouth parted"
+    },
+    "thinking": {
+      "look": "thinking, quiet analytical gaze glancing sideways"
+    },
+    "worried": {
+      "look": "worried, faintly furrowed brows and restrained unease"
+    },
+    "menacing": {
+      "look": "menacing, shadowed upper face with cold piercing glare"
+    },
+    "sighing": {
+      "look": "sighing, eyes closed with a quiet tired exhale"
+    },
+    "winking": {
+      "look": "winking, poised teasing smile with one eye closed"
     }
   }
 }

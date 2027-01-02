@@ -1,7 +1,40 @@
 {
   "stickers": {
     "neutral": {
-      "look": "neutral, calm everyday expression"
+      "look": "neutral, warm golden eyes and earnest cheerful smile"
+    },
+    "happy": {
+      "look": "happy, bright open wholesome grin"
+    },
+    "calm": {
+      "look": "calm, eyes closed peacefully"
+    },
+    "laughing": {
+      "look": "laughing, eyes curved shut in sunny delight"
+    },
+    "worried": {
+      "look": "worried, nervous upturned brows guarding her crops"
+    },
+    "surprised": {
+      "look": "surprised, wide golden eyes and startled open mouth"
+    },
+    "shocked": {
+      "look": "shocked, wide spiral-ringed startled eyes"
+    },
+    "panicking": {
+      "look": "panicking, wide startled eyes and alarmed open mouth"
+    },
+    "munch-snack": {
+      "look": "content, happily nibbling on a fresh homegrown treat"
+    },
+    "tired-harvest": {
+      "look": "weary, sitting slumped with sweat drops after farm work"
+    },
+    "blanket-zzz": {
+      "look": "asleep, curled deeply under a pink blanket snoring \"ZZZ...\""
+    },
+    "digging": {
+      "look": "energetic, digging enthusiastically with her shovel, text reads \"Digging\""
     }
   }
 }

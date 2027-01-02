@@ -1,7 +1,55 @@
 {
   "stickers": {
     "neutral": {
-      "look": "neutral, calm everyday expression"
+      "look": "neutral, breezy bright eyes and confident warm smile"
+    },
+    "laughing": {
+      "look": "laughing, eyes shut in an easygoing open laugh"
+    },
+    "happy": {
+      "look": "happy, glowing open seafarer grin"
+    },
+    "winking": {
+      "look": "winking, playful affectionate wink"
+    },
+    "smug": {
+      "look": "smug, relaxed confident half-smile"
+    },
+    "surprised": {
+      "look": "surprised, wide alert eyes and parted lips"
+    },
+    "worried": {
+      "look": "worried, softened brows and concerned look"
+    },
+    "calm": {
+      "look": "calm, eyes closed savoring the sea breeze"
+    },
+    "flustered": {
+      "look": "flustered, blushing lightly with startled mouth"
+    },
+    "excited": {
+      "look": "excited, radiant open smile"
+    },
+    "sand-buried": {
+      "look": "chill, buried up to her neck in beach sand poking a finger up"
+    },
+    "breezy-wink": {
+      "look": "playful, winking warmly with a relaxed seaside grin"
+    },
+    "fish-catch": {
+      "look": "overjoyed, hugging a plump blue fish with beaming closed eyes"
+    },
+    "bunny-curious": {
+      "look": "curious, tilting her rabbit ears with a gentle look"
+    },
+    "kiss-wink": {
+      "look": "flirtatious, winking and resting a finger on her cheek"
+    },
+    "heart-gift": {
+      "look": "affectionate, offering a glowing pink heart with eyes closed"
+    },
+    "shy-hands": {
+      "look": "shy, blushing softly with fingers clasped together"
     }
   }
 }

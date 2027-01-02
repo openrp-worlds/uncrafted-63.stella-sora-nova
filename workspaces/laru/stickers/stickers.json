@@ -1,7 +1,73 @@
 {
+  "outfits": {
+    "snowish": "a festive Snowish holiday coat with reindeer antlers and white fur trim"
+  },
   "stickers": {
     "neutral": {
-      "look": "neutral, calm everyday expression"
+      "look": "neutral, breezy violet eyes and relaxed slacker smile"
+    },
+    "sleepy": {
+      "look": "sleepy, eyes closed drowsily ready for a nap"
+    },
+    "happy": {
+      "look": "happy, cheerful upbeat open grin"
+    },
+    "excited": {
+      "look": "excited, bright playful grin"
+    },
+    "surprised": {
+      "look": "surprised, startled wide eyes and small o-mouth"
+    },
+    "shocked": {
+      "look": "shocked, huge wide hollow eyes caught slacking off"
+    },
+    "panicking": {
+      "look": "panicking, wide hollow eyes and screaming mouth on a boss call"
+    },
+    "smug": {
+      "look": "smug, cheeky teasing smirk"
+    },
+    "calm": {
+      "look": "calm, eyes closed in easygoing contentment"
+    },
+    "shy": {
+      "look": "shy, rosy blush with flustered eyes"
+    },
+    "laughing": {
+      "look": "laughing, eyes curved shut in breezy laughter"
+    },
+    "snowish-neutral": {
+      "look": "neutral, breezy smile in her Snowish holiday coat"
+    },
+    "snowish-winking": {
+      "look": "winking, cheerful wink in her Snowish holiday coat"
+    },
+    "snowish-happy": {
+      "look": "happy, bright open holiday grin in her Snowish coat"
+    },
+    "snowish-shocked": {
+      "look": "shocked, wide startled eyes in her Snowish holiday coat"
+    },
+    "snowish-smug": {
+      "look": "smug, playful teasing grin in her Snowish holiday coat"
+    },
+    "snowish-laughing": {
+      "look": "laughing, eyes shut warmly in her Snowish holiday coat"
+    },
+    "teary-beg": {
+      "look": "pleading, clasping hands with huge sparkly crying eyes"
+    },
+    "phew-flop": {
+      "look": "relieved, flopped dramatically on the floor, text reads \"Phew...\""
+    },
+    "thinking-chin": {
+      "look": "pondering, staring deadpan with a pen, text reads \"Thinking...\""
+    },
+    "open-up": {
+      "look": "cheerful, ringing a bell excitedly in her holiday coat, text reads \"Open up!\""
+    },
+    "gift-wink": {
+      "look": "playful, winking slyly while holding a small wrapped present"
     }
   }
 }

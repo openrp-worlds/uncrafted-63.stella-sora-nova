@@ -1,7 +1,43 @@
 {
   "stickers": {
     "neutral": {
-      "look": "neutral, calm everyday expression"
+      "look": "neutral, bold red eyes and determined little smirk"
+    },
+    "calm": {
+      "look": "calm, eyes closed with quiet resolve"
+    },
+    "happy": {
+      "look": "happy, bright proud smile"
+    },
+    "excited": {
+      "look": "excited, wide eager eyes and lively open grin"
+    },
+    "sighing": {
+      "look": "sighing, eyes shut with exasperated frown"
+    },
+    "laughing": {
+      "look": "laughing, eyes squeezed shut in joyful laugh"
+    },
+    "shy": {
+      "look": "shy, blushing cheeks with flustered averted gaze"
+    },
+    "angry": {
+      "look": "angry, furrowed brows and fierce feisty glare"
+    },
+    "surprised": {
+      "look": "surprised, wide startled eyes and open mouth"
+    },
+    "winking": {
+      "look": "winking, playful confident wink"
+    },
+    "glasses": {
+      "look": "nerdy, wearing thick round glasses with a focused look"
+    },
+    "flustered": {
+      "look": "flustered, blushing behind thick swirling round glasses"
+    },
+    "shark-ride": {
+      "look": "energetic, riding across waves on a floating shark ring"
     }
   }
 }

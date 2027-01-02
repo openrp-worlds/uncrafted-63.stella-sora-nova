@@ -1,7 +1,22 @@
 {
   "stickers": {
     "neutral": {
-      "look": "neutral, calm everyday expression"
+      "look": "neutral, tired half-lidded teal eyes with dark circles"
+    },
+    "sleepy": {
+      "look": "sleepy, eyes shut in drowsy exhaustion"
+    },
+    "annoyed": {
+      "look": "annoyed, wavy displeased mouth and weary stare"
+    },
+    "happy": {
+      "look": "happy, rare faint curious smile"
+    },
+    "surprised": {
+      "look": "surprised, eyes slightly widened with a small thought bubble"
+    },
+    "counter-nap": {
+      "look": "asleep, snoozing face-down on the store counter with floating \"ZZZ\""
     }
   }
 }

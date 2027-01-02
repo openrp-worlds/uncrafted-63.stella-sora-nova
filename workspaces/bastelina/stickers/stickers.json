@@ -1,7 +1,37 @@
 {
   "stickers": {
     "neutral": {
-      "look": "neutral, calm everyday expression"
+      "look": "neutral, bright green eyes and polite eager smile"
+    },
+    "happy": {
+      "look": "happy, eyes closed in an upbeat earnest smile"
+    },
+    "excited": {
+      "look": "excited, sparkling green eyes and open enthusiastic smile"
+    },
+    "worried": {
+      "look": "worried, nervous upturned brows and tense small frown"
+    },
+    "surprised": {
+      "look": "surprised, wide green eyes and startled mouth"
+    },
+    "laughing": {
+      "look": "laughing, eyes squeezed shut in a joyful beam"
+    },
+    "thinking": {
+      "look": "thinking, focused serious gaze reviewing details"
+    },
+    "flustered": {
+      "look": "flustered, startled wide eyes and hurried open mouth"
+    },
+    "sighing": {
+      "look": "sighing, eyes shut tight in stressed exhaustion"
+    },
+    "spotlight": {
+      "look": "dramatic, standing proudly in a bright white spotlight with hands on hips"
+    },
+    "determined-chibi": {
+      "look": "focused, tiny chibi standing upright with earnest sparkling eyes"
     }
   }
 }

@@ -1,7 +1,49 @@
 {
   "stickers": {
     "neutral": {
-      "look": "neutral, calm everyday expression"
+      "look": "neutral, serene teal eyes and calm reverent smile"
+    },
+    "calm": {
+      "look": "calm, eyes closed in devout quiet smile"
+    },
+    "happy": {
+      "look": "happy, wide radiant unsettlingly sweet grin"
+    },
+    "excited": {
+      "look": "excited, bright dilated eyes and eager open smile"
+    },
+    "laughing": {
+      "look": "laughing, eyes shut in ecstatic giggles"
+    },
+    "smug": {
+      "look": "smug, sharp exhilarated grin craving battle"
+    },
+    "menacing": {
+      "look": "menacing, shadowed upper face with chilling piercing stare"
+    },
+    "playful": {
+      "look": "playful, tilted bright smile with wide eyes"
+    },
+    "worried": {
+      "look": "worried, furrowed brows and rare solemn frown"
+    },
+    "angry-vein": {
+      "look": "furious, glowing crimson eye with an anger mark popping beside her"
+    },
+    "devout-bliss": {
+      "look": "ecstatic, clasping her hands in blissful pink-lit rapture"
+    },
+    "sweet-dreams": {
+      "look": "playful, smiling softly in winter trim, text reads \"Sweet Dreams~\""
+    },
+    "censored-wink": {
+      "look": "mischievous, smiling sweetly next to a red 18-plus stamp"
+    },
+    "blush-hearts": {
+      "look": "affectionate, resting a hand on her cheek surrounded by pink hearts"
+    },
+    "winter-smile": {
+      "look": "warm, beaming brightly with hands folded in her fluffy winter hat"
     }
   }
 }

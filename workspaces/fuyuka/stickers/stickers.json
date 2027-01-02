@@ -1,7 +1,70 @@
 {
   "stickers": {
     "neutral": {
-      "look": "neutral, calm everyday expression"
+      "look": "neutral, gentle crimson eyes and shy tentative smile"
+    },
+    "happy": {
+      "look": "happy, eyes curved shut in a warm bashful smile"
+    },
+    "flustered": {
+      "look": "flustered, eyes squeezed shut tightly in shy panic"
+    },
+    "laughing": {
+      "look": "laughing, bright relieved closed-eye grin"
+    },
+    "sighing": {
+      "look": "sighing, eyes closed with drooping nervous brows"
+    },
+    "worried": {
+      "look": "worried, uneasy upturned brows and hesitant frown"
+    },
+    "determined": {
+      "look": "determined, steady resolute gaze overcoming fear"
+    },
+    "shocked": {
+      "look": "shocked, wide startled eyes and open gasping mouth"
+    },
+    "gloomy": {
+      "look": "gloomy, purple shadow across brow with trembling dismay"
+    },
+    "crying": {
+      "look": "crying, eyes clamped shut with overwhelmed tearful grimace"
+    },
+    "deadpan": {
+      "look": "deadpan, tiny dot eyes frozen in blank social overload"
+    },
+    "laptop-cool": {
+      "look": "focused, wearing dark shades dramatically behind a laptop"
+    },
+    "anxiety-queen": {
+      "look": "overwhelmed, wearing a golden crown while trembling, text reads \"Social Anxiety Queen\""
+    },
+    "shy-stare": {
+      "look": "shy, looking up with huge glistening bashful red eyes"
+    },
+    "teary-plea": {
+      "look": "worried, clasping her gauntlets with big tear-filled eyes"
+    },
+    "sweet-sit": {
+      "look": "sweet, sitting neatly with sparkling eyes, text reads \"Sweet\""
+    },
+    "steam-blush": {
+      "look": "flustered, covering her bright red face as steam puffs from her head"
+    },
+    "spark-punch": {
+      "look": "fierce, punching forward with crackling fiery sparks"
+    },
+    "total-panic": {
+      "look": "panicking, hair bristling with wide horrified eyes and waving hands"
+    },
+    "off-to-work": {
+      "look": "determined, marching forward earnestly, text reads \"Off to Work\""
+    },
+    "soul-left": {
+      "look": "drained, turned pale ghost-white in silent shock"
+    },
+    "megaphone-cheer": {
+      "look": "cheering, shouting shyly into a red megaphone with sweat drops"
     }
   }
 }
